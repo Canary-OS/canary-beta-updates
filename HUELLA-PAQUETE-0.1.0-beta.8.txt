@@ -1,0 +1,1 @@
+bbf77ad74a59ab86df5918bfaa8d7213feaa73f69a889312be34583103683841  canaryos-beta-0.1.0-beta.8.tar.gz

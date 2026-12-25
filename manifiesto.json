@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-25",
-  "notas": "Beta.7: menu Inicio como la foto de referencia de Sergio (izquierda blanca de verdad, solo icono y nombre sin descripciones cortadas, derecha azul-gris sin iconos, foto del usuario sobresaliendo por arriba, buscador «Buscar programas y archivos» y boton Apagar gris clasico; en beta.6 el tema del sistema lo pintaba beige y no se parecia a la foto) y boton Apagar en la pantalla de inicio de sesion entre Cancelar e Iniciar sesion, en la caja real de abajo a la derecha, sin el boton naranja de la esquina (en beta.6 la pantalla de login tapaba nuestro boton y solo se veia el de la esquina). Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.6 con CanaryOS Update y su foto del menu y del login. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.7/canaryos-beta-0.1.0-beta.7.tar.gz",
+  "notas": "Beta.8: menu Inicio sin la franja negra de arriba (la foto sobresale sobre cristal azul como la foto de referencia, Canary Chat entero y buscador con texto visible) y boton Apagar del login como servicio del sistema junto a Iniciar sesion, con registro por si falla (en beta.7 no salia en ningun lado porque se lanzaba antes que la pantalla de login). Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.7 con CanaryOS Update y su foto del menu y del login. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.8/canaryos-beta-0.1.0-beta.8.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "6aff640ce32445e5a4c1482f67c249d039890de7c6a324bc24a19626567f0bfe",
-  "tamano": 15826481,
-  "version": "0.1.0-beta.7"
+  "sha256": "bbf77ad74a59ab86df5918bfaa8d7213feaa73f69a889312be34583103683841",
+  "tamano": 15816088,
+  "version": "0.1.0-beta.8"
 }

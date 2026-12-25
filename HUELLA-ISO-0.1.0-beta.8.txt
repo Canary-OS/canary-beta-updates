@@ -1,0 +1,1 @@
+04ec2321d0d177f5a72c0d6c6fd8d0ffe427b38c0a3c89a205ba415c144ead7f  CanaryOS-Beta-0.1.0-beta.8-amd64.iso
