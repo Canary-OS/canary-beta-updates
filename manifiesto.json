@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-25",
-  "notas": "Beta.6: boton Apagar arreglado de verdad (la regla que permite apagar estaba cerrada con llave y el sistema no podia leerla), todas las apps de la tienda con su imagen original sin engranajes genericos, tienda limpia con 137 apps (fuera Bandeja del sistema e Inicio de sesion, que son del sistema; dentro impresoras HP y Brother y lector de PDF bien visible), Canary Antivirus ya inicia (no abria en beta.5), menu Inicio como el de Windows 7 clasico con el estilo de CanaryOS, icono del escritorio Canary Navegador en vez de Internet y boton de apagado en la pantalla de inicio de sesion entre Cancelar e Iniciar sesion. Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.5 reconstruida con CanaryOS Update. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.6/canaryos-beta-0.1.0-beta.6.tar.gz",
+  "notas": "Beta.7: menu Inicio como la foto de referencia de Sergio (izquierda blanca de verdad, solo icono y nombre sin descripciones cortadas, derecha azul-gris sin iconos, foto del usuario sobresaliendo por arriba, buscador «Buscar programas y archivos» y boton Apagar gris clasico; en beta.6 el tema del sistema lo pintaba beige y no se parecia a la foto) y boton Apagar en la pantalla de inicio de sesion entre Cancelar e Iniciar sesion, en la caja real de abajo a la derecha, sin el boton naranja de la esquina (en beta.6 la pantalla de login tapaba nuestro boton y solo se veia el de la esquina). Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.6 con CanaryOS Update y su foto del menu y del login. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.7/canaryos-beta-0.1.0-beta.7.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "ba95626b6ab684b9e1f40963805eaf7289c617e389029520858ef6cbf6f07be5",
-  "tamano": 15815347,
-  "version": "0.1.0-beta.6"
+  "sha256": "6aff640ce32445e5a4c1482f67c249d039890de7c6a324bc24a19626567f0bfe",
+  "tamano": 15826481,
+  "version": "0.1.0-beta.7"
 }
