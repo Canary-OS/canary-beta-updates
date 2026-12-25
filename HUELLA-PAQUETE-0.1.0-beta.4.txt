@@ -1,0 +1,3 @@
+canaryos-beta-0.1.0-beta.4.tar.gz
+Tamano: 14764785 bytes
+SHA-256: 651e200bdab145262e3c1374897e663779d694a8d9df2e5eb779c3fb23ab0b82

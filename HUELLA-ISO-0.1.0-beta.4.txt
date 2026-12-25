@@ -1,0 +1,3 @@
+CanaryOS-Beta-0.1.0-beta.4-amd64.iso
+Tamano: 1212776448 bytes
+SHA-256: c93a283669eafbaba5e8b38c89c6897a3e4564c54c3764340fa501c36632dc8f

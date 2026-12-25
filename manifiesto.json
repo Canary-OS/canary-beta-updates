@@ -1,0 +1,11 @@
+{
+  "canal": "beta",
+  "version": "0.1.0-beta.4",
+  "fecha": "2026-12-25",
+  "notas": "Beta.4 con OK de Sergio: instalador arreglado (permisos setuid restaurados al empaquetar la ISO; en beta.3 salia codigo 127), tienda con 148 apps por categorias y las instaladas marcadas, Canary Antivirus nuevo estilo panel oscuro y gratis (sin Comprar ahora ni Premium) con actualizacion 0.9.1 en la tienda para probar el boton Actualizar, chat con verificador y escritorio sin carteles. Mantiene el arranque que funciono con 1 GB. Sin publicar en GitHub.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.4/canaryos-beta-0.1.0-beta.4.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-beta",
+  "reinicio": true,
+  "tamano": 14764785,
+  "sha256": "651e200bdab145262e3c1374897e663779d694a8d9df2e5eb779c3fb23ab0b82"
+}
