@@ -17,16 +17,19 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.4.txt` y `HUELLA-ISO-0.1.0-beta.4.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.4.
+- `HUELLA-PAQUETE-0.1.0-beta.5.txt` y `HUELLA-ISO-0.1.0-beta.5.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.5.
 
-## Beta actual: 0.1.0-beta.4
+## Beta actual: 0.1.0-beta.5
 
-- Instalador arreglado (en beta.3 fallaba con código 127).
-- Tienda con 148 apps por categorías, instaladas marcadas, y actualización
-  de apps propias.
-- Canary Antivirus nuevo, gratuito, sin «Comprar ahora» ni Premium.
-- Chat con verificador de identidad y escritorio sin carteles de error.
+- Protección en tiempo real opcional en Canary Antivirus 0.9.2: apagada por
+  defecto, vigila Descargas y Escritorio y avisa de amenazas. Analiza unos
+  segundos después de aparecer el archivo; no lo bloquea antes de abrirlo.
+- Tienda limpia con 137 apps: fuera las piezas del sistema (son del SO, no
+  de la tienda) y con el icono oficial de cada app.
+- Canary Navegador optimizado para equipos bajos.
+- Botón Apagar arreglado y pantalla que se adapta sola en máquina virtual.
+- Cartel de carga del navegador que detecta la RAM real.
 - Arranca con 1 GB de RAM y cómodo con 2 GB, según las pruebas en
   máquina virtual de Sergio.
 

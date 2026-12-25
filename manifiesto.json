@@ -1,11 +1,1 @@
-{
-  "canal": "beta",
-  "version": "0.1.0-beta.4",
-  "fecha": "2026-12-25",
-  "notas": "Beta.4 con OK de Sergio: instalador arreglado (permisos setuid restaurados al empaquetar la ISO; en beta.3 salia codigo 127), tienda con 148 apps por categorias y las instaladas marcadas, Canary Antivirus nuevo estilo panel oscuro y gratis (sin Comprar ahora ni Premium) con actualizacion 0.9.1 en la tienda para probar el boton Actualizar, chat con verificador y escritorio sin carteles. Mantiene el arranque que funciono con 1 GB. Sin publicar en GitHub.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.4/canaryos-beta-0.1.0-beta.4.tar.gz",
-  "postinst": "/usr/local/bin/canaryos-postinst-beta",
-  "reinicio": true,
-  "tamano": 14764785,
-  "sha256": "651e200bdab145262e3c1374897e663779d694a8d9df2e5eb779c3fb23ab0b82"
-}
+{"canal":"beta","fecha":"2026-12-25","notas":"Beta.5: proteccion en tiempo real opcional en Canary Antivirus 0.9.2 (apagada por defecto, vigila Descargas y Escritorio y avisa de amenazas; no bloquea antes de abrir), tienda limpia con 137 apps (fuera las piezas del sistema, GParted y htop, que son del SO) e iconos oficiales de cada app, Canary Navegador optimizado para equipos bajos, boton Apagar arreglado, pantalla que se adapta sola en maquina virtual y cartel de carga del navegador que detecta la RAM. Version de pruebas separada de Lite.","paquete_url":"https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.5/canaryos-beta-0.1.0-beta.5.tar.gz","postinst":"/usr/local/bin/canaryos-postinst-beta","reinicio":true,"sha256":"c07e631fbbfe608dabd4836af1f906854794477187a6e6067b0cb9f36e060737","tamano":15774768,"version":"0.1.0-beta.5"}
