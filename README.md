@@ -30,6 +30,8 @@ solo pasa a Lite lo que ya funciona.
 - Canary Navegador optimizado para equipos bajos.
 - Botón Apagar arreglado y pantalla que se adapta sola en máquina virtual.
 - Cartel de carga del navegador que detecta la RAM real.
+- CanaryOS Update arreglado: detecta la actualización de verdad (antes
+  la ventana leía mal la comprobación y siempre decía que no pudo).
 - Arranca con 1 GB de RAM y cómodo con 2 GB, según las pruebas en
   máquina virtual de Sergio.
 
