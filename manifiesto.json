@@ -1,1 +1,11 @@
-{"canal":"beta","fecha":"2026-12-25","notas":"Beta.5: proteccion en tiempo real opcional en Canary Antivirus 0.9.2 (apagada por defecto, vigila Descargas y Escritorio y avisa de amenazas; no bloquea antes de abrir), tienda limpia con 137 apps (fuera las piezas del sistema, GParted y htop, que son del SO) e iconos oficiales de cada app, Canary Navegador optimizado para equipos bajos, boton Apagar arreglado, pantalla que se adapta sola en maquina virtual y cartel de carga del navegador que detecta la RAM. CanaryOS Update arreglado: la ventana leia mal el resultado de la comprobacion y siempre decia que no pudo comprobar (fallo visto por Sergio en beta.4); ahora detecta la actualizacion y los carteles ya no muestran \\n literales. Version de pruebas separada de Lite.","paquete_url":"https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.5/canaryos-beta-0.1.0-beta.5.tar.gz","postinst":"/usr/local/bin/canaryos-postinst-beta","reinicio":true,"sha256":"7d924d2eb188d344ea19415cdb81bd60bd6edf24e4b97544b2c6c21b903e20f6","tamano":15785400,"version":"0.1.0-beta.5"}
+{
+  "canal": "beta",
+  "fecha": "2026-12-25",
+  "notas": "Beta.6: boton Apagar arreglado de verdad (la regla que permite apagar estaba cerrada con llave y el sistema no podia leerla), todas las apps de la tienda con su imagen original sin engranajes genericos, tienda limpia con 137 apps (fuera Bandeja del sistema e Inicio de sesion, que son del sistema; dentro impresoras HP y Brother y lector de PDF bien visible), Canary Antivirus ya inicia (no abria en beta.5), menu Inicio como el de Windows 7 clasico con el estilo de CanaryOS, icono del escritorio Canary Navegador en vez de Internet y boton de apagado en la pantalla de inicio de sesion entre Cancelar e Iniciar sesion. Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.5 reconstruida con CanaryOS Update. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.6/canaryos-beta-0.1.0-beta.6.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-beta",
+  "reinicio": true,
+  "sha256": "ba95626b6ab684b9e1f40963805eaf7289c617e389029520858ef6cbf6f07be5",
+  "tamano": 15815347,
+  "version": "0.1.0-beta.6"
+}

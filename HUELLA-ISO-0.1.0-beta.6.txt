@@ -1,0 +1,2 @@
+7141188af708f9d719b2d09ecbd3921c75c1d34da9ce98a638210ea27e8a87ed  CanaryOS-Beta-0.1.0-beta.6-amd64.iso
+tamano: 1213972480 bytes

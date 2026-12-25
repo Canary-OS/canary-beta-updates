@@ -17,23 +17,23 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.5.txt` y `HUELLA-ISO-0.1.0-beta.5.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.5.
+- `HUELLA-PAQUETE-0.1.0-beta.6.txt` y `HUELLA-ISO-0.1.0-beta.6.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.6.
 
-## Beta actual: 0.1.0-beta.5
+## Beta actual: 0.1.0-beta.6
 
-- Protección en tiempo real opcional en Canary Antivirus 0.9.2: apagada por
-  defecto, vigila Descargas y Escritorio y avisa de amenazas. Analiza unos
-  segundos después de aparecer el archivo; no lo bloquea antes de abrirlo.
-- Tienda limpia con 137 apps: fuera las piezas del sistema (son del SO, no
-  de la tienda) y con el icono oficial de cada app.
-- Canary Navegador optimizado para equipos bajos.
-- Botón Apagar arreglado y pantalla que se adapta sola en máquina virtual.
-- Cartel de carga del navegador que detecta la RAM real.
-- CanaryOS Update arreglado: detecta la actualización de verdad (antes
-  la ventana leía mal la comprobación y siempre decía que no pudo).
-- Arranca con 1 GB de RAM y cómodo con 2 GB, según las pruebas en
-  máquina virtual de Sergio.
+- Botón Apagar arreglado de verdad: la regla que permite apagar estaba
+  cerrada con llave y el sistema no podía leerla.
+- Todas las apps de la tienda con su imagen original, sin engranajes
+  genéricos. Tienda limpia con 137 apps: fuera Bandeja del sistema e
+  Inicio de sesión, que son del sistema; dentro impresoras HP y Brother y lector de PDF bien visible.
+- Canary Antivirus ya inicia (en beta.5 no abría).
+- Menú Inicio como el de Windows 7 clásico, con el estilo de CanaryOS.
+- Icono del escritorio «Canary Navegador» en vez de «Internet».
+- Botón de apagado en la pantalla de inicio de sesión, entre Cancelar e
+  Iniciar sesión.
+- Probado en seco (Beta 50/50); falta la prueba real actualizando desde
+  la beta.5 reconstruida con CanaryOS Update.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

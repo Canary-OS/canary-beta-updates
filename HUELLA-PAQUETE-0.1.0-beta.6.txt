@@ -1,0 +1,2 @@
+ba95626b6ab684b9e1f40963805eaf7289c617e389029520858ef6cbf6f07be5  canaryos-beta-0.1.0-beta.6.tar.gz
+tamano: 15815347 bytes
