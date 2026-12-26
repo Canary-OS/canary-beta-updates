@@ -17,30 +17,29 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.17.txt` y `HUELLA-ISO-0.1.0-beta.17.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.17.
+- `HUELLA-PAQUETE-0.1.0-beta.18.txt` y `HUELLA-ISO-0.1.0-beta.18.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.18.
 
-## Beta actual: 0.1.0-beta.17
+## Beta actual: 0.1.0-beta.18
 
-- Barra de tareas abajo del todo como en beta.1 (foto
-  Sergio 8eaf: la barra XP Luna quedaba con hueco negro
-  debajo): posición `p=8;x=0;y=0` bloqueada, 44 px, sin
-  autoocultar, forzada en el postinst en hogares ya
-  instalados y en cada inicio de sesión con xfconf en
-  vivo. Barra XP Luna azul abajo, botón Inicio circular
-  Win7 cristal verde que sobresale 12 px sobre la
-  barra con el canario, foto del menú con borde
-  pequeño por encima sin mover, sin tocar fondo ni
-  iconos; bloque CSS aparte reversible.
-- Incluye beta.16: menú franja azul fina con foto
-  superpuesta y sin textos «Instaladas de la Tienda» ni
-  «Programas recientes», Apagar login a la par de
-  Iniciar sesión sin barra negra inferior, navegador
-  en VM con H.264/VAAPI para vídeo 1080p.
-- Probado en seco (Beta 60/60, tienda 0 fallos,
+- Foto del menú como estaba, sin mover, con borde
+  pequeño (foto Sergio cf8e): al adelgazar la franja
+  azul en beta.16/17 las columnas subieron 24 px y la
+  foto se veía movida; vuelve la geometría de antes
+  (margin_top 36, marco 92, foto 80, margin_end 104,
+  borde 1 px, foto superpuesta por encima).
+- Botón Inicio XP verde con el logo de antes
+  (`canaryos-inicio-xp.png`), no circular: fuera el
+  orbe Win7 de beta.17; lanzador del panel y skel con
+  icono XP, y el postinst devuelve el icono XP en
+  hogares ya instalados.
+- Incluye beta.17 (barra XP Luna abajo del todo como
+  beta.1) y beta.16 (menú sin textos, Apagar login a
+  la par sin barra negra, navegador VM H.264/VAAPI).
+- Probado en seco (Beta 60/60, tienda 36 OK,
   antivirus-en-tienda 14/14, tiempo real 0 fallos) e
   ISO verificada por dentro; falta prueba real de
-  Sergio con foto de la barra abajo del todo.
+  Sergio con foto del menú y de la barra.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

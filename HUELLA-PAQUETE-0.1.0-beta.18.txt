@@ -1,0 +1,3 @@
+canaryos-beta-0.1.0-beta.18.tar.gz
+15856880 bytes
+SHA-256 8d31dfcaa98b1a52cc8ef4ab5e8ba229d9ce7649231432cca33652455c8bb37d
