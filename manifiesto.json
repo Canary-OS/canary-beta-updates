@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.27: en «Otros...» Apagar tapaba Cancelar (Sergio foto 64e probando beta.26) porque el detector nunca encontraba Iniciar sesion (su texto blanco parte las filas azules) y mandaba el respaldo fijo; detector arreglado, en «Otros...» Apagar va solo-icono de 36 px en el hueco entre Cancelar e Iniciar sin tapar ninguno, y en modo sergio completo copiando el tamano de Iniciar sesion, centrado y alineado en su fila (foto fcb). Apps de la barra a la derecha de Inicio sin quedar debajo (foto b1e): reserva real 132 px. Incluye beta.26/beta.25/beta.24. Probado en seco (Beta 60/60), captura real del codigo en X virtual en los dos modos con la barra de abajo completa e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.27/canaryos-beta-0.1.0-beta.27.tar.gz",
+  "notas": "Beta.28: tras beta.27 Sergio arranco a consola tty1 sin login (foto 17c) y luego Apagar salio solo-icono pequeno en modo sergio (foto 43d). Arranque grafico garantizado: default.target a graphical, display-manager a lightdm desenmascarado, lightdm habilitado y carpetas con su dueno; overlay Apagar con limites y escaneo cada 3 s. Detector Otros exige dos casillas y fila baja, asi en modo sergio Apagar va completo igual que Iniciar sesion. Incluye beta.27/beta.26. Seco 60/60, captura real del codigo en X virtual con barra de abajo e ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.28/canaryos-beta-0.1.0-beta.28.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "632929ff53df73277247b789be2ce4443a762d52f9331867b5acb053d8f4b2bc",
-  "tamano": 15880698,
-  "version": "0.1.0-beta.27"
+  "sha256": "1ce587298e7353a9205bcede998787199174107b1c604b5388109b08d3cae266",
+  "tamano": 15881210,
+  "version": "0.1.0-beta.28"
 }

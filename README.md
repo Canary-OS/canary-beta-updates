@@ -17,25 +17,20 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.27.txt` y `HUELLA-ISO-0.1.0-beta.27.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.27.
+- `HUELLA-PAQUETE-0.1.0-beta.28.txt` y `HUELLA-ISO-0.1.0-beta.28.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.28.
 
-## Beta actual: 0.1.0-beta.27
+## Beta actual: 0.1.0-beta.28
 
-- Login «Otros…»: Apagar ya no tapa «Cancelar»
-  (foto 64e); va solo-icono en el hueco entre
-  Cancelar e Iniciar sesión.
-- Login modo sergio: Apagar completo, mismo tamaño
-  que Iniciar sesión, centrado y alineado (foto fcb).
-- Apps de la barra a la derecha de Inicio, sin
-  quedar debajo (foto b1e): reserva 132 px.
-- Incluye beta.26, beta.25 y beta.24.
-- Probado en seco (Beta 60/60), captura real del
-  código en X virtual en los dos modos con la barra
-  de abajo e ISO verificada por dentro; falta que
-  Sergio apruebe la foto previa y su prueba real
-  en VM. Sin publicar en GitHub ni web hasta su
-  aprobación.
+- Arranque gráfico garantizado tras consola tty1
+  (foto 17c): graphical + LightDM desenmascarado.
+- Apagar igual que Iniciar sesión en modo sergio
+  (foto 43d); solo-icono solo en «Otros…».
+- Incluye beta.27 y beta.26.
+- Seco 60/60, captura real en X virtual con barra
+  de abajo e ISO verificada por dentro; falta
+  aprobación de Sergio y su prueba real en VM.
+  Sin publicar en GitHub ni web hasta su aprobación.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/
