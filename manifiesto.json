@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.16 solo menu y login: franja azul superior del menu Inicio fina (12px, antes 36) con la foto superpuesta por encima sin agrandar el menu, barra de abajo como estaba (foto 583_52) y sin textos Instaladas de la Tienda ni Programas recientes; Apagar login un pelin abajo (+8px) a la par de Iniciar sesion (foto 48578); fuera la barra negra inferior del login, indicators vacio oculta el panel del greeter (foto c999); navegador en VM con menos CPU en video 1080p: extension propia que pide H.264 en vez de VP9/AV1, VAAPI si hay, sin disable-software-rasterizer ni disable-gpu-compositing; barra XP Luna azul con Inicio verde (imagen barra-xp-luna-azul.jpg), bloque CSS aparte reversible a la barra anterior. Incluye beta.15. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta prueba real de Sergio foto menu/login. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.16/canaryos-beta-0.1.0-beta.16.tar.gz",
+  "notas": "Beta.17 barra de tareas abajo del todo como beta.1 (foto 8eaf: la barra XP Luna quedaba con hueco negro debajo): posicion p=8;x=0;y=0 bloqueada, 44px, sin autoocultar, forzada en postinst en hogares instalados y en cada inicio de sesion con xfconf en vivo; barra XP Luna azul abajo, boton Inicio circular Win7 cristal verde que sobresale 12px sobre la barra con canario, foto menu borde pequeno por encima sin mover, sin tocar fondo ni iconos, reversible. Incluye beta.16 (menu franja fina foto superpuesta sin textos, Apagar login a la par sin barra negra, navegador VM H.264/VAAPI video 1080p). Probado en seco (Beta 60/60, tienda 0 fallos, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta prueba real de Sergio foto barra abajo. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.17/canaryos-beta-0.1.0-beta.17.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "2f2af4e595391106a140f336b82ecdb7b612a87755e6c7f4322af1b7752863ba",
-  "tamano": 15854751,
-  "version": "0.1.0-beta.16"
+  "sha256": "f2f5290ce6c10d798d6b337f999191e007c9aca0893f2176fd882ebac199f08d",
+  "tamano": 15906647,
+  "version": "0.1.0-beta.17"
 }
