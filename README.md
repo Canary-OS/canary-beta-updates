@@ -17,25 +17,25 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.22.txt` y `HUELLA-ISO-0.1.0-beta.22.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.22.
+- `HUELLA-PAQUETE-0.1.0-beta.23.txt` y `HUELLA-ISO-0.1.0-beta.23.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.23.
 
-## Beta actual: 0.1.0-beta.22
+## Beta actual: 0.1.0-beta.23
 
-- Menú Inicio NO ocupa la barra de tareas de verdad
-  (Sergio fotos 740/58 probando beta.21): reserva
-  explícita de los 44 px de la barra desde la geometría
-  del monitor, techo duro de alto y límite inferior en
-  el borde superior de la barra.
-- Al pulsar Todos los programas la lista rueda dentro
-  sin hacer crecer la ventana ni ocupar la barra.
-- Botón Inicio en dos piezas reales pegadas: imagen
-  separada (plugin-1 solo icono) y texto «Inicio»
-  visible (plugin-10 solo etiqueta).
-- Incluye beta.21, beta.20 (franja bajada foto encima
-  sin mover, sin barra blanca), beta.19, beta.18,
-  beta.17 (barra XP Luna abajo) y beta.16.
-- Probado en seco (Beta 60/60, tienda 36 OK,
+- Menú Todos los programas NO ocupa la barra (Sergio
+  foto 234 probando beta.22): alto natural capado,
+  enlaces con alto calculado y 8 px de aire sobre la
+  barra.
+- Botón Inicio propio verde XP con imagen separada y
+  texto «Inicio» visible (foto 161).
+- Fuera la barra azul flotante vacía de arriba a la
+  izquierda (foto 97): solo panel-1 abajo.
+- Login: Apagar ya no sale antes de la caja de sesión
+  (fotos cf8/363) y mide lo mismo que Iniciar sesión;
+  letras de Apagar del menú visibles sin hover.
+- Incluye beta.22, beta.21 y beta.20 (franja bajada
+  foto encima sin mover, sin barra blanca).
+- Probado en seco (Beta 60/60, tienda 0 fallos,
   antivirus-en-tienda 14/14, tiempo real 0 fallos) e
   ISO verificada por dentro; falta que Sergio apruebe
   la foto previa y su prueba real en VM. Sin publicar

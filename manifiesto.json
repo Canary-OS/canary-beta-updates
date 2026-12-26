@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.22 menu Inicio NO ocupa la barra de tareas de verdad (Sergio fotos 740/58 probando beta.21): reserva explicita de los 44 px de la barra desde la geometria del monitor, techo duro de alto y limite inferior en el borde superior de la barra, porque el workarea de su VM no la descontaba. Al pulsar Todos los programas la lista rueda dentro sin hacer crecer la ventana ni ocupar la barra. Boton Inicio en dos piezas reales pegadas: imagen separada (plugin-1 solo icono canaryos-inicio-logo.png) y texto Inicio visible (plugin-10 solo etiqueta), porque en Xfce show-labels sustituye al icono y beta.21 salia solo la imagen. Incluye beta.21/beta.20 (franja bajada foto encima sin mover, sin barra blanca), beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.22/canaryos-beta-0.1.0-beta.22.tar.gz",
+  "notas": "Beta.23 menu Todos los programas NO ocupa la barra (Sergio foto 234 probando beta.22): el alto natural de la columna derecha superaba el techo y la ventana crecia sobre la barra; enlaces con alto calculado, CSS sin min-height que infle, 8 px de aire sobre la barra. Boton Inicio propio verde XP con imagen separada y texto Inicio visible (foto 161: el plugin-10 del panel no aparecia). Fuera la barra azul flotante vacia arriba a la izquierda (foto 97: panel extra, solo panel-1 abajo). Login: Apagar ya no sale antes de la caja de sesion (fotos cf8/363) y mide lo mismo que Iniciar sesion (138x38); letras de Apagar del menu visibles sin pasar el raton. Incluye beta.22/beta.21/beta.20. Probado en seco (Beta 60/60, tienda 0 fallos, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.23/canaryos-beta-0.1.0-beta.23.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "fafb7fa397a02db68578b03ffa5036932048537246463cf5beb8dfb830a6ff12",
-  "tamano": 15873983,
-  "version": "0.1.0-beta.22"
+  "sha256": "8d5d05f9f0712b31fd975483bf755382c834bdfd54f5ec5a0e8d70bc83d788ae",
+  "tamano": 15876291,
+  "version": "0.1.0-beta.23"
 }
