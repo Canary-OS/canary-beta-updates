@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.15: boton Apagar login a la izquierda de Iniciar sesion donde marca la flecha de Sergio (foto 582_46), caja real medida 402x196 centrada 50%/55%, Iniciar al 54,7% y centro 79,0%; antes salia a la derecha de la contrasena por suponer caja 35%x29%. Incluye beta.14: menu Inicio fiel referencia, apps tienda Escritorio/Inicio, Speedtest servidores, Diagnostico solo Beta. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio foto login. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.15/canaryos-beta-0.1.0-beta.15.tar.gz",
+  "notas": "Beta.16 solo menu y login: franja azul superior del menu Inicio fina (12px, antes 36) con la foto superpuesta por encima sin agrandar el menu, barra de abajo como estaba (foto 583_52) y sin textos Instaladas de la Tienda ni Programas recientes; Apagar login un pelin abajo (+8px) a la par de Iniciar sesion (foto 48578); fuera la barra negra inferior del login, indicators vacio oculta el panel del greeter (foto c999); navegador en VM con menos CPU en video 1080p: extension propia que pide H.264 en vez de VP9/AV1, VAAPI si hay, sin disable-software-rasterizer ni disable-gpu-compositing; barra XP Luna azul con Inicio verde (imagen barra-xp-luna-azul.jpg), bloque CSS aparte reversible a la barra anterior. Incluye beta.15. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta prueba real de Sergio foto menu/login. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.16/canaryos-beta-0.1.0-beta.16.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "6c8c7c936c5cb528edaa19641cc93188b499447382f3e5e48b6f79150b35e398",
-  "tamano": 15841922,
-  "version": "0.1.0-beta.15"
+  "sha256": "2f2af4e595391106a140f336b82ecdb7b612a87755e6c7f4322af1b7752863ba",
+  "tamano": 15854751,
+  "version": "0.1.0-beta.16"
 }
