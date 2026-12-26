@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.23 menu Todos los programas NO ocupa la barra (Sergio foto 234 probando beta.22): el alto natural de la columna derecha superaba el techo y la ventana crecia sobre la barra; enlaces con alto calculado, CSS sin min-height que infle, 8 px de aire sobre la barra. Boton Inicio propio verde XP con imagen separada y texto Inicio visible (foto 161: el plugin-10 del panel no aparecia). Fuera la barra azul flotante vacia arriba a la izquierda (foto 97: panel extra, solo panel-1 abajo). Login: Apagar ya no sale antes de la caja de sesion (fotos cf8/363) y mide lo mismo que Iniciar sesion (138x38); letras de Apagar del menu visibles sin pasar el raton. Incluye beta.22/beta.21/beta.20. Probado en seco (Beta 60/60, tienda 0 fallos, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.23/canaryos-beta-0.1.0-beta.23.tar.gz",
+  "notas": "Beta.24 menu Inicio NO ocupa la barra fuera ni en Todos los programas (Sergio fotos 586/587 probando beta.23; boton Inicio ya puesto): causa medida en X virtual con el GTK real, la ventana media 760 de alto porque el scroll con politica NEVER pide el alto entero de la lista e ignora el techo; con AUTOMATIC y techo 640 mide 692 y acaba 8 px encima de la barra a 768 y a 1080, sin barra de desplazamiento visible. El boton Inicio propio ya no tapa las apps de la barra (foto 588): los lanzadores de respaldo reservan sus 116 px exactos, medido en GTK real. Fuera el error «No se ha podido reiniciar el panel» (foto 586): solo se reinicia el panel si vive, si no se arranca. Login: menu de Apagar visible sin pasar el raton (fotos 0fe/03d, el CSS pintaba sus letras en blanco) y Apagar solo boton exacto 138x38 sin ocupar los dos lados (icono a 20 px). Incluye beta.23/beta.22/beta.21. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos), medido en X virtual e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.24/canaryos-beta-0.1.0-beta.24.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "8d5d05f9f0712b31fd975483bf755382c834bdfd54f5ec5a0e8d70bc83d788ae",
-  "tamano": 15876291,
-  "version": "0.1.0-beta.23"
+  "sha256": "5afc6009abc917c2aead5032d60914b3409a072c75fa54d64dc17eeba2027669",
+  "tamano": 15876962,
+  "version": "0.1.0-beta.24"
 }

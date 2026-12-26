@@ -17,24 +17,26 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.23.txt` y `HUELLA-ISO-0.1.0-beta.23.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.23.
+- `HUELLA-PAQUETE-0.1.0-beta.24.txt` y `HUELLA-ISO-0.1.0-beta.24.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.24.
 
-## Beta actual: 0.1.0-beta.23
+## Beta actual: 0.1.0-beta.24
 
-- Menú Todos los programas NO ocupa la barra (Sergio
-  foto 234 probando beta.22): alto natural capado,
-  enlaces con alto calculado y 8 px de aire sobre la
-  barra.
-- Botón Inicio propio verde XP con imagen separada y
-  texto «Inicio» visible (foto 161).
-- Fuera la barra azul flotante vacía de arriba a la
-  izquierda (foto 97): solo panel-1 abajo.
-- Login: Apagar ya no sale antes de la caja de sesión
-  (fotos cf8/363) y mide lo mismo que Iniciar sesión;
-  letras de Apagar del menú visibles sin hover.
-- Incluye beta.22, beta.21 y beta.20 (franja bajada
-  foto encima sin mover, sin barra blanca).
+- Menú Inicio NO ocupa la barra fuera ni en Todos los
+  programas (Sergio fotos 586/587 probando beta.23):
+  causa medida en X virtual, el scroll con política
+  NEVER inflaba la ventana a 760 de alto; ahora mide
+  692 y acaba 8 px encima de la barra.
+- El botón Inicio propio ya no tapa las apps de la
+  barra (foto 588): reserva de 116 px exactos.
+- Fuera el error «No se ha podido reiniciar el panel»
+  (foto 586): solo se reinicia si el panel vive.
+- Login: menú de Apagar visible sin pasar el ratón
+  (fotos 0fe/03d) y Apagar solo botón exacto 138x38
+  sin ocupar los dos lados.
+- Incluye beta.23, beta.22 y beta.21 (botón Inicio
+  verde XP con imagen separada y texto «Inicio»,
+  franja bajada foto encima sin mover).
 - Probado en seco (Beta 60/60, tienda 0 fallos,
   antivirus-en-tienda 14/14, tiempo real 0 fallos) e
   ISO verificada por dentro; falta que Sergio apruebe
