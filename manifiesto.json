@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.28: tras beta.27 Sergio arranco a consola tty1 sin login (foto 17c) y luego Apagar salio solo-icono pequeno en modo sergio (foto 43d). Arranque grafico garantizado: default.target a graphical, display-manager a lightdm desenmascarado, lightdm habilitado y carpetas con su dueno; overlay Apagar con limites y escaneo cada 3 s. Detector Otros exige dos casillas y fila baja, asi en modo sergio Apagar va completo igual que Iniciar sesion. Incluye beta.27/beta.26. Seco 60/60, captura real del codigo en X virtual con barra de abajo e ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.28/canaryos-beta-0.1.0-beta.28.tar.gz",
+  "notas": "Beta.29: apps a la derecha de Inicio en el punto azul (fotos 266/600, tarea x=208), un solo Inicio logo+texto sin el segundo verde (fotos 601/91e), red automatica NetworkManager+autoconnect (foto 232), menu sin cuadro beige/blanco abajo y buscador con texto (foto d7c). Incluye beta.28/beta.27. Seco 60/60, ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.29/canaryos-beta-0.1.0-beta.29.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "1ce587298e7353a9205bcede998787199174107b1c604b5388109b08d3cae266",
-  "tamano": 15881210,
-  "version": "0.1.0-beta.28"
+  "sha256": "0f11b60bc3e5b7741a8052b565c52b92aceaf330e4cce55d10e81fc158ac1b8f",
+  "tamano": 15882211,
+  "version": "0.1.0-beta.29"
 }
