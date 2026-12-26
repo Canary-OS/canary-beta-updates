@@ -17,13 +17,15 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.32.txt` y `HUELLA-ISO-0.1.0-beta.32.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.32.
+- `HUELLA-PAQUETE-0.1.0-beta.33.txt` y `HUELLA-ISO-0.1.0-beta.33.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.33.
 
-## Beta actual: 0.1.0-beta.32
+## Beta actual: 0.1.0-beta.33
 
-- Fuera XP: vuelve la barra de CanaryOS Lite 1.1.5.
-- Incluye beta.31.
+- Barra de CanaryOS Lite 1.1.5 completa: volumen,
+  internet, flecha y reloj hora/fecha.
+- Sin cartel «reiniciar el panel» (foto 603).
+- Incluye beta.32.
 - Seco 60/60, captura real en X virtual e ISO
   verificada por dentro; falta aprobacion de Sergio
   y su prueba real en VM.

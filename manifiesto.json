@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.32: fuera XP, vuelve la barra de CanaryOS Lite 1.1.5 (cristal Aero canario, Inicio lanzador del panel con logo, sin boton verde XP ni plugin-10). Incluye beta.31. Seco 60/60, captura real X virtual con barra completa aprobada por Sergio, ISO verificada por dentro; falta su prueba real. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.32/canaryos-beta-0.1.0-beta.32.tar.gz",
+  "notas": "Beta.33: barra Lite 1.1.5 completa (volumen, internet, flecha, reloj hora/fecha), sin cartel reiniciar panel foto 603. Incluye beta.32. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.33/canaryos-beta-0.1.0-beta.33.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "7ca6530f97f2df7cb66c9fbb1ae1ce77ad8f8948347c194ad77efd6eca9dacfd",
-  "tamano": 15878802,
-  "version": "0.1.0-beta.32"
+  "sha256": "7d1241b8c553784f5ad5b6ecd8121bd810e08c0c9691482ff3f75cf1a3f50045",
+  "tamano": 15881160,
+  "version": "0.1.0-beta.33"
 }
