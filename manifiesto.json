@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.18 foto del menu como estaba sin mover con borde pequeno (foto cf8e: al adelgazar la franja azul en beta.16/17 las columnas subieron y la foto se veia movida; vuelve margin_top 36, marco 92, foto 80, margin_end 104, borde 1px) y boton Inicio XP verde con el logo de antes (canaryos-inicio-xp.png), NO circular: fuera el orbe Win7 de beta.17, lanzador del panel y skel con icono XP y postinst que devuelve el icono en hogares instalados. Incluye beta.17 (barra XP Luna abajo del todo) y beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta prueba real de Sergio foto menu y barra. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.18/canaryos-beta-0.1.0-beta.18.tar.gz",
+  "notas": "Beta.20 menu Inicio como la referencia Windows 7 de Sergio (foto 585, flecha azul): franja azul superior bajada 36 px hasta casi a ras de las columnas con la foto por encima SIN mover (geometria beta.18 intacta margin_top 36, marco 92, foto 80, margin_end 104, borde pequeno, boton Inicio XP verde logo anterior, barra XP Luna abajo) y recorte XShape de la parte alta de la ventana salvo el rectangulo de la foto, sin compositor ni transparencia; sin barra blanca de desplazamiento en el menu (rueda sigue bajando); si XShape fallara queda como beta.18. Incluye beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.20/canaryos-beta-0.1.0-beta.20.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "8d31dfcaa98b1a52cc8ef4ab5e8ba229d9ce7649231432cca33652455c8bb37d",
-  "tamano": 15856880,
-  "version": "0.1.0-beta.18"
+  "sha256": "abc66efd1f94a46e74dd1bd02b05e495a62e5fdf94a77aaaa5bd414ad80eea8c",
+  "tamano": 15857706,
+  "version": "0.1.0-beta.20"
 }

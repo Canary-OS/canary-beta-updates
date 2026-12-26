@@ -1,0 +1,3 @@
+canaryos-beta-0.1.0-beta.20.tar.gz
+15857706 bytes
+SHA-256 abc66efd1f94a46e74dd1bd02b05e495a62e5fdf94a77aaaa5bd414ad80eea8c
