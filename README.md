@@ -17,14 +17,13 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.30.txt` y `HUELLA-ISO-0.1.0-beta.30.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.30.
+- `HUELLA-PAQUETE-0.1.0-beta.32.txt` y `HUELLA-ISO-0.1.0-beta.32.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.32.
 
-## Beta actual: 0.1.0-beta.30
+## Beta actual: 0.1.0-beta.32
 
-- Las apps abiertas ya no quedan debajo del boton
-  Inicio: se mueve solo la app abierta, no el boton.
-- Incluye beta.29 y beta.28.
+- Fuera XP: vuelve la barra de CanaryOS Lite 1.1.5.
+- Incluye beta.31.
 - Seco 60/60, captura real en X virtual e ISO
   verificada por dentro; falta aprobacion de Sergio
   y su prueba real en VM.

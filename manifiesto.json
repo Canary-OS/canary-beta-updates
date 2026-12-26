@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.30: las apps abiertas ya no quedan debajo del boton Inicio; se mueve solo la app abierta, no el boton (orden de la barra forzado en cada inicio de sesion). Incluye beta.29/beta.28. Seco 60/60, captura real X virtual con orden malo simulado, ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.30/canaryos-beta-0.1.0-beta.30.tar.gz",
+  "notas": "Beta.32: fuera XP, vuelve la barra de CanaryOS Lite 1.1.5 (cristal Aero canario, Inicio lanzador del panel con logo, sin boton verde XP ni plugin-10). Incluye beta.31. Seco 60/60, captura real X virtual con barra completa aprobada por Sergio, ISO verificada por dentro; falta su prueba real. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.32/canaryos-beta-0.1.0-beta.32.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "550a141ba180baa5bf3a956db0a526c52ec5cad078537cd8d9bcc792dcff50ec",
-  "tamano": 15882555,
-  "version": "0.1.0-beta.30"
+  "sha256": "7ca6530f97f2df7cb66c9fbb1ae1ce77ad8f8948347c194ad77efd6eca9dacfd",
+  "tamano": 15878802,
+  "version": "0.1.0-beta.32"
 }
