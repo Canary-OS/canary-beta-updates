@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.24 menu Inicio NO ocupa la barra fuera ni en Todos los programas (Sergio fotos 586/587 probando beta.23; boton Inicio ya puesto): causa medida en X virtual con el GTK real, la ventana media 760 de alto porque el scroll con politica NEVER pide el alto entero de la lista e ignora el techo; con AUTOMATIC y techo 640 mide 692 y acaba 8 px encima de la barra a 768 y a 1080, sin barra de desplazamiento visible. El boton Inicio propio ya no tapa las apps de la barra (foto 588): los lanzadores de respaldo reservan sus 116 px exactos, medido en GTK real. Fuera el error «No se ha podido reiniciar el panel» (foto 586): solo se reinicia el panel si vive, si no se arranca. Login: menu de Apagar visible sin pasar el raton (fotos 0fe/03d, el CSS pintaba sus letras en blanco) y Apagar solo boton exacto 138x38 sin ocupar los dos lados (icono a 20 px). Incluye beta.23/beta.22/beta.21. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos), medido en X virtual e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.24/canaryos-beta-0.1.0-beta.24.tar.gz",
+  "notas": "Beta.25: menu Inicio ya NO ocupa la barra (Sergio foto 599 probando beta.24) y la foto del menu va un poco mas a la derecha y mas arriba, como marcan sus flechas (franja 52, margin_end 68, captura real del codigo en X virtual). Login: en modo Otros Apagar tapaba Cancelar y quedaba sobre la fila (fotos 589/590); ahora busca el boton azul Iniciar sesion en los pixeles de la pantalla y se pone 8 px a su izquierda en la misma fila en los dos modos, con la posicion fija de respaldo. Fuera el cartel «No se ha podido reiniciar el panel» (foto 598): xfconf-query imprime «Value is an array with N items» y ese N se contaba como un panel mas, reiniciando el panel en cada inicio de sesion; parseo arreglado y nunca --restart por D-Bus. Boton Inicio redondeado sin esquinas blancas (foto 26b): recorte fisico XShape radio 14, en las esquinas se ve la barra azul. Incluye beta.24/beta.23/beta.22. Probado en seco (Beta 60/60, tienda 0 fallos, antivirus-en-tienda 14/14), detector y boton medidos en X virtual e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.25/canaryos-beta-0.1.0-beta.25.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "5afc6009abc917c2aead5032d60914b3409a072c75fa54d64dc17eeba2027669",
-  "tamano": 15876962,
-  "version": "0.1.0-beta.24"
+  "sha256": "8afd7853688fcaadf512222d4f224df22c1aee6734ab0c5041a46aeb6dda1983",
+  "tamano": 15878702,
+  "version": "0.1.0-beta.25"
 }
