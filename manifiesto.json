@@ -1,11 +1,11 @@
 {
   "canal": "beta",
-  "fecha": "2026-12-25",
-  "notas": "Beta.8: menu Inicio sin la franja negra de arriba (la foto sobresale sobre cristal azul como la foto de referencia, Canary Chat entero y buscador con texto visible) y boton Apagar del login como servicio del sistema junto a Iniciar sesion, con registro por si falla (en beta.7 no salia en ningun lado porque se lanzaba antes que la pantalla de login). Probado en seco (Beta 50/50); falta la prueba real de Sergio actualizando desde la beta.7 con CanaryOS Update y su foto del menu y del login. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.8/canaryos-beta-0.1.0-beta.8.tar.gz",
+  "fecha": "2026-12-26",
+  "notas": "Beta.9: boton Apagar del login pinta primero junto a Iniciar sesion, con respaldo nativo en la esquina para nunca quedarse sin apagar y Diagnostico login en el Escritorio (en beta.8 el proceso caia en silencio antes de pintar, segun el registro de Sergio); Canary Antivirus 0.9.3 ya abre de verdad (la tienda llevaba el paquete viejo que pisaba el arreglo), con registro y ventana de error visible; menu Inicio sin franja negra. Probado en seco (Beta 51/51); falta la prueba real de Sergio actualizando desde la beta.8 con CanaryOS Update y su foto del login y del antivirus. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.9/canaryos-beta-0.1.0-beta.9.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "bbf77ad74a59ab86df5918bfaa8d7213feaa73f69a889312be34583103683841",
-  "tamano": 15816088,
-  "version": "0.1.0-beta.8"
+  "sha256": "58b045af463b8a33999c5da2dabb8f9a9b6050e46fad7891bdb0eb1e414e0e82",
+  "tamano": 15820408,
+  "version": "0.1.0-beta.9"
 }
