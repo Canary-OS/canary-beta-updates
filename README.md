@@ -17,18 +17,17 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.29.txt` y `HUELLA-ISO-0.1.0-beta.29.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.29.
+- `HUELLA-PAQUETE-0.1.0-beta.30.txt` y `HUELLA-ISO-0.1.0-beta.30.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.30.
 
-## Beta actual: 0.1.0-beta.29
+## Beta actual: 0.1.0-beta.30
 
-- Apps a la derecha de Inicio, un solo Inicio
-  logo+texto (fotos 266/600/601/91e).
-- Red automatica al arrancar (foto 232).
-- Menu sin cuadro blanco abajo (foto d7c).
-- Incluye beta.28 y beta.27.
-- Seco 60/60 e ISO verificada por dentro; falta
-  aprobacion de Sergio y su prueba real en VM.
+- Las apps abiertas ya no quedan debajo del boton
+  Inicio: se mueve solo la app abierta, no el boton.
+- Incluye beta.29 y beta.28.
+- Seco 60/60, captura real en X virtual e ISO
+  verificada por dentro; falta aprobacion de Sergio
+  y su prueba real en VM.
   Sin publicar en GitHub ni web hasta su aprobacion.
 
 La ISO se descarga desde la página web de actualizaciones:

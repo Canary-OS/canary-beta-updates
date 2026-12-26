@@ -1,0 +1,3 @@
+canaryos-beta-0.1.0-beta.30.tar.gz
+tamano: 15882555 bytes
+sha256: 550a141ba180baa5bf3a956db0a526c52ec5cad078537cd8d9bcc792dcff50ec

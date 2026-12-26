@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.29: apps a la derecha de Inicio en el punto azul (fotos 266/600, tarea x=208), un solo Inicio logo+texto sin el segundo verde (fotos 601/91e), red automatica NetworkManager+autoconnect (foto 232), menu sin cuadro beige/blanco abajo y buscador con texto (foto d7c). Incluye beta.28/beta.27. Seco 60/60, ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.29/canaryos-beta-0.1.0-beta.29.tar.gz",
+  "notas": "Beta.30: las apps abiertas ya no quedan debajo del boton Inicio; se mueve solo la app abierta, no el boton (orden de la barra forzado en cada inicio de sesion). Incluye beta.29/beta.28. Seco 60/60, captura real X virtual con orden malo simulado, ISO verificada por dentro; falta aprobacion y prueba real. Sin publicar GitHub/web hasta aprobacion. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.30/canaryos-beta-0.1.0-beta.30.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "0f11b60bc3e5b7741a8052b565c52b92aceaf330e4cce55d10e81fc158ac1b8f",
-  "tamano": 15882211,
-  "version": "0.1.0-beta.29"
+  "sha256": "550a141ba180baa5bf3a956db0a526c52ec5cad078537cd8d9bcc792dcff50ec",
+  "tamano": 15882555,
+  "version": "0.1.0-beta.30"
 }
