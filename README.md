@@ -17,19 +17,26 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.9.txt` y `HUELLA-ISO-0.1.0-beta.9.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.9.
+- `HUELLA-PAQUETE-0.1.0-beta.10.txt` y `HUELLA-ISO-0.1.0-beta.10.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.10.
 
-## Beta actual: 0.1.0-beta.9
+## Beta actual: 0.1.0-beta.10
 
-- Botón Apagar del login pinta primero junto a Iniciar sesión,
-  con respaldo nativo en la esquina y Diagnóstico login en el
-  Escritorio. En beta.8 caía en silencio antes de pintar.
-- Canary Antivirus 0.9.3: la tienda llevaba el paquete viejo
-  que pisaba el arreglo; ahora abre, con registro y error visible.
-- Menú Inicio sin franja negra, como la foto de referencia.
-- Probado en seco (Beta 51/51); falta la prueba real actualizando
-  desde la beta.8 y la foto del login y del antivirus.
+- Menú Inicio compacto de Sergio (izquierda 250x430) con la izquierda blanca de verdad: EventBox
+  blanco, CSS con prioridad de usuario y buscador blanco.
+- Diagnóstico login en el menú, buscable sin acentos
+  («diagnostico») y en Desktop y Escritorio, sobrescribiendo
+  el acceso anterior al actualizar.
+- Canary Antivirus 0.9.4 abre.
+- Canary Navegador vuelve a abrir: el postinst dejaba el
+  binario Electron sin permiso de ejecución; ahora log
+  visible en ~/canary-navegador.log y ventana de error.
+- Honesto: el botón Apagar del login volvió a la esquina y
+  aún falta junto a Iniciar sesión.
+- Probado en seco (Beta 56/56, tienda 35, antivirus-en-tienda
+  14/14, tiempo real 13); falta la prueba real de Sergio
+  actualizando desde la beta.9 y su foto del menú, el login
+  el antivirus y el navegador.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

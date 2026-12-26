@@ -1,0 +1,1 @@
+475172ac585f36ee14d22637617fedaf0cbe8a71d0f0390ec7334e0212ded7c4  CanaryOS-Beta-0.1.0-beta.10-amd64.iso
