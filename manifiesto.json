@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.25: menu Inicio ya NO ocupa la barra (Sergio foto 599 probando beta.24) y la foto del menu va un poco mas a la derecha y mas arriba, como marcan sus flechas (franja 52, margin_end 68, captura real del codigo en X virtual). Login: en modo Otros Apagar tapaba Cancelar y quedaba sobre la fila (fotos 589/590); ahora busca el boton azul Iniciar sesion en los pixeles de la pantalla y se pone 8 px a su izquierda en la misma fila en los dos modos, con la posicion fija de respaldo. Fuera el cartel «No se ha podido reiniciar el panel» (foto 598): xfconf-query imprime «Value is an array with N items» y ese N se contaba como un panel mas, reiniciando el panel en cada inicio de sesion; parseo arreglado y nunca --restart por D-Bus. Boton Inicio redondeado sin esquinas blancas (foto 26b): recorte fisico XShape radio 14, en las esquinas se ve la barra azul. Incluye beta.24/beta.23/beta.22. Probado en seco (Beta 60/60, tienda 0 fallos, antivirus-en-tienda 14/14), detector y boton medidos en X virtual e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.25/canaryos-beta-0.1.0-beta.25.tar.gz",
+  "notas": "Beta.26: Apagar del login salio fuera de la caja debajo (Sergio foto ae0 probando beta.25) porque el detector confundio el fondo azul Navidad con el boton Iniciar sesion; ahora solo vale un rectangulo azul solido 120-170x30-46 en la fila del login, y sin candidato manda la posicion fija dentro de la caja, 8 px a la izquierda de Iniciar sesion en la misma fila en los dos modos. Apps de la barra a la derecha del boton Inicio (foto e3b): reserva 148 px. Incluye beta.25/beta.24/beta.23. Probado en seco (Beta 60/60), detector medido sobre captura real del codigo en X virtual con la barra de abajo completa e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.26/canaryos-beta-0.1.0-beta.26.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "8afd7853688fcaadf512222d4f224df22c1aee6734ab0c5041a46aeb6dda1983",
-  "tamano": 15878702,
-  "version": "0.1.0-beta.25"
+  "sha256": "465d723a937b2ef2a7bae894f33da380b9e77b5b7442a21b249065a11af95151",
+  "tamano": 15879307,
+  "version": "0.1.0-beta.26"
 }

@@ -17,10 +17,10 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.25.txt` y `HUELLA-ISO-0.1.0-beta.25.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.25.
+- `HUELLA-PAQUETE-0.1.0-beta.26.txt` y `HUELLA-ISO-0.1.0-beta.26.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.26.
 
-## Beta actual: 0.1.0-beta.25
+## Beta actual: 0.1.0-beta.26
 
 - Menú Inicio ya NO ocupa la barra (foto 599) y la
   foto del menú va más a la derecha y más arriba,
@@ -34,7 +34,7 @@ solo pasa a Lite lo que ya funciona.
   contaba como un panel más y se reiniciaba siempre.
 - Botón Inicio redondeado sin esquinas blancas
   (foto 26b): recorte físico, se ve la barra azul.
-- Incluye beta.24, beta.23 y beta.22.
+- Incluye beta.25, beta.24 y beta.23.
 - Probado en seco (Beta 60/60, tienda 0 fallos,
   antivirus-en-tienda 14/14), medido en X virtual e
   ISO verificada por dentro; falta que Sergio
