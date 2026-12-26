@@ -17,20 +17,25 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.12.txt` y `HUELLA-ISO-0.1.0-beta.12.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.12.
+- `HUELLA-PAQUETE-0.1.0-beta.14.txt` y `HUELLA-ISO-0.1.0-beta.14.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.14.
 
-## Beta actual: 0.1.0-beta.12
+## Beta actual: 0.1.0-beta.14
 
-- Menú Inicio con el código completo de Sergio
-  (canaryos-inicio-completo.py, 250x430+190x430).
-- Botón Apagar login al lado de Iniciar sesión, misma fila,
-  sin botón en la esquina.
+- Botón Apagar login a la izquierda de Iniciar sesión
+  y centrado vertical con él, sin botón en la esquina.
+- Menú Inicio fiel a la referencia (380x650+300x650,
+  izquierda blanca pura, 11 apps enteras iconos 44,
+  derecha cristal sin iconos, foto centrada
+  sobresaliendo, Apagar cristal azul con flecha).
+- Apps instaladas desde la Tienda con icono en
+  Escritorio y Desktop e Inicio; Speedtest con ventana
+  de servidores para elegir y medir.
 - Diagnóstico login solo en Beta, no pasa a Lite.
 - Antivirus y navegador confirmados por Sergio en beta.11.
-- Probado en seco (Beta 58/58, tienda 36,
+- Probado en seco (Beta 60/60, tienda 36,
   antivirus-en-tienda 14/14) e ISO verificada por dentro;
-  falta prueba real de Sergio desde beta.11 y foto menú/login.
+  falta prueba real de Sergio y foto menú/login/tienda.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

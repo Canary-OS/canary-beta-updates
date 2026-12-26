@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.12: menu Inicio con el codigo completo de Sergio (canaryos-inicio-completo.py, 250x430+190x430); boton Apagar login AL LADO de Iniciar sesion misma fila y sin esquina; Diagnostico login solo en Beta, no pasa a Lite; antivirus y navegador confirmados por Sergio en beta.11. Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio actualizando desde beta.11 y foto menu/login. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.12/canaryos-beta-0.1.0-beta.12.tar.gz",
+  "notas": "Beta.14: boton Apagar login a la izquierda de Iniciar sesion y CENTRADO vertical con el (mismo centro y altura aprox.), sin esquina; menu Inicio fiel a la referencia de Sergio (380x650+300x650, izquierda blanca pura, 11 apps enteras iconos 44 texto 16, derecha cristal sin iconos con separadores tras Musica y Equipo, foto 80 centrada sobresaliendo, Apagar cristal azul+flecha como la imagen, Todos beige, buscador lupa derecha); incluye beta.13: apps tienda icono Escritorio y Desktop e Inicio, Speedtest ventana servidores, Diagnostico solo Beta no pasa a Lite. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio foto login/menu/tienda. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.14/canaryos-beta-0.1.0-beta.14.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "567c1815db296e35434224c595461637c52c2b20a88c80aed03f2077e231d0db",
-  "tamano": 15833253,
-  "version": "0.1.0-beta.12"
+  "sha256": "d964e7b301f00c8f9ced9415031e94c03e36e1eccb83d41bf3131bb069b72e9e",
+  "tamano": 15841908,
+  "version": "0.1.0-beta.14"
 }
