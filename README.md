@@ -17,29 +17,25 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.26.txt` y `HUELLA-ISO-0.1.0-beta.26.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.26.
+- `HUELLA-PAQUETE-0.1.0-beta.27.txt` y `HUELLA-ISO-0.1.0-beta.27.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.27.
 
-## Beta actual: 0.1.0-beta.26
+## Beta actual: 0.1.0-beta.27
 
-- Menú Inicio ya NO ocupa la barra (foto 599) y la
-  foto del menú va más a la derecha y más arriba,
-  como marcan las flechas de Sergio.
-- Login: en modo «Otros…» Apagar tapaba «Cancelar»
-  (fotos 589/590); ahora sigue al botón azul
-  «Iniciar sesión» y va 8 px a su izquierda en la
-  misma fila en los dos modos.
-- Fuera el cartel «No se ha podido reiniciar el
-  panel» (foto 598): la cabecera de xfconf-query se
-  contaba como un panel más y se reiniciaba siempre.
-- Botón Inicio redondeado sin esquinas blancas
-  (foto 26b): recorte físico, se ve la barra azul.
-- Incluye beta.25, beta.24 y beta.23.
-- Probado en seco (Beta 60/60, tienda 0 fallos,
-  antivirus-en-tienda 14/14), medido en X virtual e
-  ISO verificada por dentro; falta que Sergio
-  apruebe la foto previa y su prueba real en VM.
-  Sin publicar en GitHub ni web hasta su aprobación.
+- Login «Otros…»: Apagar ya no tapa «Cancelar»
+  (foto 64e); va solo-icono en el hueco entre
+  Cancelar e Iniciar sesión.
+- Login modo sergio: Apagar completo, mismo tamaño
+  que Iniciar sesión, centrado y alineado (foto fcb).
+- Apps de la barra a la derecha de Inicio, sin
+  quedar debajo (foto b1e): reserva 132 px.
+- Incluye beta.26, beta.25 y beta.24.
+- Probado en seco (Beta 60/60), captura real del
+  código en X virtual en los dos modos con la barra
+  de abajo e ISO verificada por dentro; falta que
+  Sergio apruebe la foto previa y su prueba real
+  en VM. Sin publicar en GitHub ni web hasta su
+  aprobación.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

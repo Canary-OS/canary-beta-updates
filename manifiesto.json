@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.26: Apagar del login salio fuera de la caja debajo (Sergio foto ae0 probando beta.25) porque el detector confundio el fondo azul Navidad con el boton Iniciar sesion; ahora solo vale un rectangulo azul solido 120-170x30-46 en la fila del login, y sin candidato manda la posicion fija dentro de la caja, 8 px a la izquierda de Iniciar sesion en la misma fila en los dos modos. Apps de la barra a la derecha del boton Inicio (foto e3b): reserva 148 px. Incluye beta.25/beta.24/beta.23. Probado en seco (Beta 60/60), detector medido sobre captura real del codigo en X virtual con la barra de abajo completa e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.26/canaryos-beta-0.1.0-beta.26.tar.gz",
+  "notas": "Beta.27: en «Otros...» Apagar tapaba Cancelar (Sergio foto 64e probando beta.26) porque el detector nunca encontraba Iniciar sesion (su texto blanco parte las filas azules) y mandaba el respaldo fijo; detector arreglado, en «Otros...» Apagar va solo-icono de 36 px en el hueco entre Cancelar e Iniciar sin tapar ninguno, y en modo sergio completo copiando el tamano de Iniciar sesion, centrado y alineado en su fila (foto fcb). Apps de la barra a la derecha de Inicio sin quedar debajo (foto b1e): reserva real 132 px. Incluye beta.26/beta.25/beta.24. Probado en seco (Beta 60/60), captura real del codigo en X virtual en los dos modos con la barra de abajo completa e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.27/canaryos-beta-0.1.0-beta.27.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "465d723a937b2ef2a7bae894f33da380b9e77b5b7442a21b249065a11af95151",
-  "tamano": 15879307,
-  "version": "0.1.0-beta.26"
+  "sha256": "632929ff53df73277247b789be2ce4443a762d52f9331867b5acb053d8f4b2bc",
+  "tamano": 15880698,
+  "version": "0.1.0-beta.27"
 }
