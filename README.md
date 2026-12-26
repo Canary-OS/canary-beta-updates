@@ -17,13 +17,14 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.14.txt` y `HUELLA-ISO-0.1.0-beta.14.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.14.
+- `HUELLA-PAQUETE-0.1.0-beta.15.txt` y `HUELLA-ISO-0.1.0-beta.15.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.15.
 
-## Beta actual: 0.1.0-beta.14
+## Beta actual: 0.1.0-beta.15
 
-- Botón Apagar login a la izquierda de Iniciar sesión
-  y centrado vertical con él, sin botón en la esquina.
+- Botón Apagar login a la izquierda de Iniciar sesión,
+  donde marca la flecha de Sergio (foto 582_46): caja
+  real medida 402x196 centrada 50%/55%, sin esquina.
 - Menú Inicio fiel a la referencia (380x650+300x650,
   izquierda blanca pura, 11 apps enteras iconos 44,
   derecha cristal sin iconos, foto centrada

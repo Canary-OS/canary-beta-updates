@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.14: boton Apagar login a la izquierda de Iniciar sesion y CENTRADO vertical con el (mismo centro y altura aprox.), sin esquina; menu Inicio fiel a la referencia de Sergio (380x650+300x650, izquierda blanca pura, 11 apps enteras iconos 44 texto 16, derecha cristal sin iconos con separadores tras Musica y Equipo, foto 80 centrada sobresaliendo, Apagar cristal azul+flecha como la imagen, Todos beige, buscador lupa derecha); incluye beta.13: apps tienda icono Escritorio y Desktop e Inicio, Speedtest ventana servidores, Diagnostico solo Beta no pasa a Lite. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio foto login/menu/tienda. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.14/canaryos-beta-0.1.0-beta.14.tar.gz",
+  "notas": "Beta.15: boton Apagar login a la izquierda de Iniciar sesion donde marca la flecha de Sergio (foto 582_46), caja real medida 402x196 centrada 50%/55%, Iniciar al 54,7% y centro 79,0%; antes salia a la derecha de la contrasena por suponer caja 35%x29%. Incluye beta.14: menu Inicio fiel referencia, apps tienda Escritorio/Inicio, Speedtest servidores, Diagnostico solo Beta. Probado en seco (Beta 60/60, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio foto login. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.15/canaryos-beta-0.1.0-beta.15.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "d964e7b301f00c8f9ced9415031e94c03e36e1eccb83d41bf3131bb069b72e9e",
-  "tamano": 15841908,
-  "version": "0.1.0-beta.14"
+  "sha256": "6c8c7c936c5cb528edaa19641cc93188b499447382f3e5e48b6f79150b35e398",
+  "tamano": 15841922,
+  "version": "0.1.0-beta.15"
 }
