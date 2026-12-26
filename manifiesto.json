@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.33: barra Lite 1.1.5 completa (volumen, internet, flecha, reloj hora/fecha), sin cartel reiniciar panel foto 603. Incluye beta.32. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.33/canaryos-beta-0.1.0-beta.33.tar.gz",
+  "notas": "Beta.34: logotipo original de cada app de la tienda en Escritorio e Inicio (Transmission, Minas, Analizador, Energia, fotos 605/604), boton Desinstalar propio en la tienda, menu sin cuadro blanco foto 13d. Incluye beta.33. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.34/canaryos-beta-0.1.0-beta.34.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "7d1241b8c553784f5ad5b6ecd8121bd810e08c0c9691482ff3f75cf1a3f50045",
-  "tamano": 15881160,
-  "version": "0.1.0-beta.33"
+  "sha256": "d085bc3522b068a8b2bc409e9ae9844bb5b137394a18ee5d8e63883346416ec6",
+  "tamano": 15881984,
+  "version": "0.1.0-beta.34"
 }
