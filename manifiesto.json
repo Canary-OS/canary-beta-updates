@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.10: menu Inicio compacto de Sergio (izquierda 250x430) con la izquierda blanca de verdad (EventBox blanco, CSS con prioridad de usuario y buscador blanco); Diagnostico login ya sale en el menu, se encuentra buscando sin acentos (diagnostico) y el postinst lo deja en Desktop y Escritorio sobrescribiendo el anterior; Canary Antivirus 0.9.4 abre; Canary Navegador vuelve a abrir (el postinst dejaba el binario Electron sin permiso de ejecucion) con registro visible en ~/canary-navegador.log y ventana de error si falla. Honesto: el boton Apagar del login volvio a la esquina y aun falta junto a Iniciar sesion. Probado en seco (Beta 56/56, tienda 35, antivirus-en-tienda 14/14, tiempo real 13); falta la prueba real de Sergio actualizando desde la beta.9 con CanaryOS Update y su foto del menu, el login, el antivirus y el navegador. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.10/canaryos-beta-0.1.0-beta.10.tar.gz",
+  "notas": "Beta.11: menu Inicio como la referencia de Sergio (izquierda 340x620, derecha 260x620, iconos de 40, foto con marco y Apagar dentro del panel); Speedtest (speedtest-cli) en la tienda, 138 apps con icono; login sin el crash munmap_chunk (punteros X con c_void_p, sin XFree sobre memoria de Python) y ~power nativo de respaldo en la esquina; Canary Antivirus 0.9.5 con la barra de progreso oculta en reposo y al terminar; Canary Navegador con cartel Abriendo instantaneo y arranque rapido (sin red de fondo de Chromium, sin GPU en VM, tiempos en ~/canary-navegador.log). Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda 14/14, tiempo real 13) e ISO verificada por dentro; falta la prueba real de Sergio actualizando desde la beta.10 con CanaryOS Update y su foto del menu, el login, el antivirus y el navegador. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.11/canaryos-beta-0.1.0-beta.11.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "502b60ab8bd5a31bf23633ae3ad1100107c4f53326a05d2b9b70535f557dad49",
-  "tamano": 15831989,
-  "version": "0.1.0-beta.10"
+  "sha256": "9183dc0c1cd721d7fcd4ae09526132ff29c3b6b55e58d6ee73bd83c0ccbb197d",
+  "tamano": 15833340,
+  "version": "0.1.0-beta.11"
 }

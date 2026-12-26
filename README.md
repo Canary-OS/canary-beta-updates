@@ -17,26 +17,27 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.10.txt` y `HUELLA-ISO-0.1.0-beta.10.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.10.
+- `HUELLA-PAQUETE-0.1.0-beta.11.txt` y `HUELLA-ISO-0.1.0-beta.11.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.11.
 
-## Beta actual: 0.1.0-beta.10
+## Beta actual: 0.1.0-beta.11
 
-- Menú Inicio compacto de Sergio (izquierda 250x430) con la izquierda blanca de verdad: EventBox
-  blanco, CSS con prioridad de usuario y buscador blanco.
-- Diagnóstico login en el menú, buscable sin acentos
-  («diagnostico») y en Desktop y Escritorio, sobrescribiendo
-  el acceso anterior al actualizar.
-- Canary Antivirus 0.9.4 abre.
-- Canary Navegador vuelve a abrir: el postinst dejaba el
-  binario Electron sin permiso de ejecución; ahora log
-  visible en ~/canary-navegador.log y ventana de error.
-- Honesto: el botón Apagar del login volvió a la esquina y
-  aún falta junto a Iniciar sesión.
-- Probado en seco (Beta 56/56, tienda 35, antivirus-en-tienda
-  14/14, tiempo real 13); falta la prueba real de Sergio
-  actualizando desde la beta.9 y su foto del menú, el login
-  el antivirus y el navegador.
+- Menú Inicio como la referencia de Sergio: izquierda 340x620,
+  derecha 260x620, iconos de 40, foto con marco y Apagar
+  dentro del panel.
+- Speedtest (speedtest-cli) en la tienda: 138 apps con icono.
+- Login sin el crash munmap_chunk (punteros X con c_void_p,
+  sin XFree sobre memoria de Python); ~power nativo de
+  respaldo en la esquina.
+- Canary Antivirus 0.9.5 con la barra de progreso oculta
+  en reposo y al terminar.
+- Canary Navegador con cartel «Abriendo» instantáneo y
+  arranque rápido (sin red de fondo de Chromium, sin GPU
+  en VM, tiempos en ~/canary-navegador.log).
+- Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda
+  14/14, tiempo real 13) e ISO verificada por dentro; falta
+  la prueba real de Sergio actualizando desde la beta.10 y
+  su foto del menú, el login, el antivirus y el navegador.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

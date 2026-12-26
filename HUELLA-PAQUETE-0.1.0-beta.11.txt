@@ -1,0 +1,1 @@
+9183dc0c1cd721d7fcd4ae09526132ff29c3b6b55e58d6ee73bd83c0ccbb197d  canaryos-beta-0.1.0-beta.11.tar.gz
