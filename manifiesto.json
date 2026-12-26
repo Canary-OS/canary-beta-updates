@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.20 menu Inicio como la referencia Windows 7 de Sergio (foto 585, flecha azul): franja azul superior bajada 36 px hasta casi a ras de las columnas con la foto por encima SIN mover (geometria beta.18 intacta margin_top 36, marco 92, foto 80, margin_end 104, borde pequeno, boton Inicio XP verde logo anterior, barra XP Luna abajo) y recorte XShape de la parte alta de la ventana salvo el rectangulo de la foto, sin compositor ni transparencia; sin barra blanca de desplazamiento en el menu (rueda sigue bajando); si XShape fallara queda como beta.18. Incluye beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.20/canaryos-beta-0.1.0-beta.20.tar.gz",
+  "notas": "Beta.21 menu Inicio NO ocupa ni tapa la barra de tareas (Sergio fotos efe5/fd51): alto adaptado al area de trabajo sin la barra de 44 px, lista de Todos los programas rueda dentro sin hacer crecer la ventana y recolocacion en cada size-allocate con el alto real, asi el menu acaba encima de la barra. Boton Inicio con la imagen separada (canaryos-inicio-logo.png, solo el logo) y que diga Inicio en texto grande al lado (show-labels del lanzador + CSS), ya no texto metido en la pastilla. Incluye beta.20 (franja bajada foto encima sin mover, sin barra blanca), beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.21/canaryos-beta-0.1.0-beta.21.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "abc66efd1f94a46e74dd1bd02b05e495a62e5fdf94a77aaaa5bd414ad80eea8c",
-  "tamano": 15857706,
-  "version": "0.1.0-beta.20"
+  "sha256": "89f506e0708771a111ed1110bc7057a097982870ac213a6e2a6c29f5091f9cde",
+  "tamano": 15872168,
+  "version": "0.1.0-beta.21"
 }

@@ -17,28 +17,24 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.20.txt` y `HUELLA-ISO-0.1.0-beta.20.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.20.
+- `HUELLA-PAQUETE-0.1.0-beta.21.txt` y `HUELLA-ISO-0.1.0-beta.21.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.21.
 
-## Beta actual: 0.1.0-beta.20
+## Beta actual: 0.1.0-beta.21
 
-- Menú Inicio como la referencia Windows 7 de Sergio
-  (foto 585, flecha azul): franja azul superior bajada
-  36 px hasta casi a ras de las columnas, con la foto
-  por encima SIN mover. Geometría beta.18 intacta
-  (margin_top 36, marco 92, foto 80, margin_end 104,
-  borde pequeño) y recorte XShape de la parte alta de
-  la ventana salvo el rectángulo de la foto, sin
-  compositor ni transparencia. Si XShape fallara, el
-  menú queda como beta.18.
-- Sin barra blanca de desplazamiento en el menú
-  (política NEVER + CSS); la rueda del ratón sigue
-  bajando la lista.
-- Incluye beta.19, beta.18 (foto como estaba, botón
-  Inicio XP verde logo anterior), beta.17 (barra XP
-  Luna abajo del todo) y beta.16 (menú sin textos,
-  Apagar login a la par sin barra negra, navegador VM
-  H.264/VAAPI).
+- Menú Inicio NO ocupa ni tapa la barra de tareas
+  (Sergio fotos efe5/fd51): alto adaptado al área de
+  trabajo sin la barra de 44 px, la lista de Todos los
+  programas rueda dentro sin hacer crecer la ventana y
+  recolocación en cada size-allocate con el alto real;
+  el menú acaba encima de la barra.
+- Botón Inicio con la imagen separada
+  (canaryos-inicio-logo.png, solo el logo) y que diga
+  Inicio en texto grande al lado (show-labels del
+  lanzador + CSS), ya no texto metido en la pastilla.
+- Incluye beta.20 (franja bajada foto encima sin mover,
+  sin barra blanca), beta.19, beta.18, beta.17 (barra
+  XP Luna abajo) y beta.16.
 - Probado en seco (Beta 60/60, tienda 36 OK,
   antivirus-en-tienda 14/14, tiempo real 0 fallos) e
   ISO verificada por dentro; falta que Sergio apruebe
