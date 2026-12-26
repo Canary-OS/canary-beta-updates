@@ -1,0 +1,3 @@
+CanaryOS-Beta-0.1.0-beta.12-amd64.iso
+1213972480 bytes
+SHA-256 0a9b75597f13cf211fd5511bc73956de439fbe194fd2e5374eb5f092f61e3a68

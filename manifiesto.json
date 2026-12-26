@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.11: menu Inicio como la referencia de Sergio (izquierda 340x620, derecha 260x620, iconos de 40, foto con marco y Apagar dentro del panel); Speedtest (speedtest-cli) en la tienda, 138 apps con icono; login sin el crash munmap_chunk (punteros X con c_void_p, sin XFree sobre memoria de Python) y ~power nativo de respaldo en la esquina; Canary Antivirus 0.9.5 con la barra de progreso oculta en reposo y al terminar; Canary Navegador con cartel Abriendo instantaneo y arranque rapido (sin red de fondo de Chromium, sin GPU en VM, tiempos en ~/canary-navegador.log). Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda 14/14, tiempo real 13) e ISO verificada por dentro; falta la prueba real de Sergio actualizando desde la beta.10 con CanaryOS Update y su foto del menu, el login, el antivirus y el navegador. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.11/canaryos-beta-0.1.0-beta.11.tar.gz",
+  "notas": "Beta.12: menu Inicio con el codigo completo de Sergio (canaryos-inicio-completo.py, 250x430+190x430); boton Apagar login AL LADO de Iniciar sesion misma fila y sin esquina; Diagnostico login solo en Beta, no pasa a Lite; antivirus y navegador confirmados por Sergio en beta.11. Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda 14/14) e ISO verificada por dentro; falta prueba real de Sergio actualizando desde beta.11 y foto menu/login. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.12/canaryos-beta-0.1.0-beta.12.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "9183dc0c1cd721d7fcd4ae09526132ff29c3b6b55e58d6ee73bd83c0ccbb197d",
-  "tamano": 15833340,
-  "version": "0.1.0-beta.11"
+  "sha256": "567c1815db296e35434224c595461637c52c2b20a88c80aed03f2077e231d0db",
+  "tamano": 15833253,
+  "version": "0.1.0-beta.12"
 }

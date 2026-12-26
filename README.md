@@ -17,27 +17,20 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.11.txt` y `HUELLA-ISO-0.1.0-beta.11.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.11.
+- `HUELLA-PAQUETE-0.1.0-beta.12.txt` y `HUELLA-ISO-0.1.0-beta.12.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.12.
 
-## Beta actual: 0.1.0-beta.11
+## Beta actual: 0.1.0-beta.12
 
-- Menú Inicio como la referencia de Sergio: izquierda 340x620,
-  derecha 260x620, iconos de 40, foto con marco y Apagar
-  dentro del panel.
-- Speedtest (speedtest-cli) en la tienda: 138 apps con icono.
-- Login sin el crash munmap_chunk (punteros X con c_void_p,
-  sin XFree sobre memoria de Python); ~power nativo de
-  respaldo en la esquina.
-- Canary Antivirus 0.9.5 con la barra de progreso oculta
-  en reposo y al terminar.
-- Canary Navegador con cartel «Abriendo» instantáneo y
-  arranque rápido (sin red de fondo de Chromium, sin GPU
-  en VM, tiempos en ~/canary-navegador.log).
-- Probado en seco (Beta 58/58, tienda 36, antivirus-en-tienda
-  14/14, tiempo real 13) e ISO verificada por dentro; falta
-  la prueba real de Sergio actualizando desde la beta.10 y
-  su foto del menú, el login, el antivirus y el navegador.
+- Menú Inicio con el código completo de Sergio
+  (canaryos-inicio-completo.py, 250x430+190x430).
+- Botón Apagar login al lado de Iniciar sesión, misma fila,
+  sin botón en la esquina.
+- Diagnóstico login solo en Beta, no pasa a Lite.
+- Antivirus y navegador confirmados por Sergio en beta.11.
+- Probado en seco (Beta 58/58, tienda 36,
+  antivirus-en-tienda 14/14) e ISO verificada por dentro;
+  falta prueba real de Sergio desde beta.11 y foto menú/login.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/
