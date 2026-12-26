@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.21 menu Inicio NO ocupa ni tapa la barra de tareas (Sergio fotos efe5/fd51): alto adaptado al area de trabajo sin la barra de 44 px, lista de Todos los programas rueda dentro sin hacer crecer la ventana y recolocacion en cada size-allocate con el alto real, asi el menu acaba encima de la barra. Boton Inicio con la imagen separada (canaryos-inicio-logo.png, solo el logo) y que diga Inicio en texto grande al lado (show-labels del lanzador + CSS), ya no texto metido en la pastilla. Incluye beta.20 (franja bajada foto encima sin mover, sin barra blanca), beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.21/canaryos-beta-0.1.0-beta.21.tar.gz",
+  "notas": "Beta.22 menu Inicio NO ocupa la barra de tareas de verdad (Sergio fotos 740/58 probando beta.21): reserva explicita de los 44 px de la barra desde la geometria del monitor, techo duro de alto y limite inferior en el borde superior de la barra, porque el workarea de su VM no la descontaba. Al pulsar Todos los programas la lista rueda dentro sin hacer crecer la ventana ni ocupar la barra. Boton Inicio en dos piezas reales pegadas: imagen separada (plugin-1 solo icono canaryos-inicio-logo.png) y texto Inicio visible (plugin-10 solo etiqueta), porque en Xfce show-labels sustituye al icono y beta.21 salia solo la imagen. Incluye beta.21/beta.20 (franja bajada foto encima sin mover, sin barra blanca), beta.19/beta.18/beta.17/beta.16. Probado en seco (Beta 60/60, tienda 36 OK, antivirus-en-tienda 14/14, tiempo real 0 fallos) e ISO verificada por dentro; falta que Sergio apruebe la foto previa y su prueba real en VM. Sin publicar en GitHub ni web hasta su aprobacion. Version de pruebas separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.22/canaryos-beta-0.1.0-beta.22.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "89f506e0708771a111ed1110bc7057a097982870ac213a6e2a6c29f5091f9cde",
-  "tamano": 15872168,
-  "version": "0.1.0-beta.21"
+  "sha256": "fafb7fa397a02db68578b03ffa5036932048537246463cf5beb8dfb830a6ff12",
+  "tamano": 15873983,
+  "version": "0.1.0-beta.22"
 }

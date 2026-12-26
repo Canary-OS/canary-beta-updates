@@ -17,24 +17,24 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.21.txt` y `HUELLA-ISO-0.1.0-beta.21.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.21.
+- `HUELLA-PAQUETE-0.1.0-beta.22.txt` y `HUELLA-ISO-0.1.0-beta.22.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.22.
 
-## Beta actual: 0.1.0-beta.21
+## Beta actual: 0.1.0-beta.22
 
-- Menú Inicio NO ocupa ni tapa la barra de tareas
-  (Sergio fotos efe5/fd51): alto adaptado al área de
-  trabajo sin la barra de 44 px, la lista de Todos los
-  programas rueda dentro sin hacer crecer la ventana y
-  recolocación en cada size-allocate con el alto real;
-  el menú acaba encima de la barra.
-- Botón Inicio con la imagen separada
-  (canaryos-inicio-logo.png, solo el logo) y que diga
-  Inicio en texto grande al lado (show-labels del
-  lanzador + CSS), ya no texto metido en la pastilla.
-- Incluye beta.20 (franja bajada foto encima sin mover,
-  sin barra blanca), beta.19, beta.18, beta.17 (barra
-  XP Luna abajo) y beta.16.
+- Menú Inicio NO ocupa la barra de tareas de verdad
+  (Sergio fotos 740/58 probando beta.21): reserva
+  explícita de los 44 px de la barra desde la geometría
+  del monitor, techo duro de alto y límite inferior en
+  el borde superior de la barra.
+- Al pulsar Todos los programas la lista rueda dentro
+  sin hacer crecer la ventana ni ocupar la barra.
+- Botón Inicio en dos piezas reales pegadas: imagen
+  separada (plugin-1 solo icono) y texto «Inicio»
+  visible (plugin-10 solo etiqueta).
+- Incluye beta.21, beta.20 (franja bajada foto encima
+  sin mover, sin barra blanca), beta.19, beta.18,
+  beta.17 (barra XP Luna abajo) y beta.16.
 - Probado en seco (Beta 60/60, tienda 36 OK,
   antivirus-en-tienda 14/14, tiempo real 0 fallos) e
   ISO verificada por dentro; falta que Sergio apruebe
