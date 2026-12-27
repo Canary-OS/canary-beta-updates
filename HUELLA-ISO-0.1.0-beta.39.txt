@@ -1,0 +1,2 @@
+6a4c8cf4be5941fbd8fc02ea47f041b36e15f93276b327db18424bc7b8645d10  CanaryOS-Beta-0.1.0-beta.39-amd64.iso
+1215168512 bytes
