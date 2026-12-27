@@ -1,0 +1,2 @@
+0264be923ef83332e2832944b25cbe86acef23c8a91c9bc274a21c6462dc5b10  canaryos-beta-0.2.0-beta.2.tar.gz
+16745286 bytes

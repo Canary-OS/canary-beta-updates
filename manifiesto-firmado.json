@@ -1,0 +1,13 @@
+{
+  "canal": "beta",
+  "fecha": "2026-12-27",
+  "firma": "OHAqPQKnhNwqXbEtO+eojzGTM4RQS7e5uy+iamNEBs7mPvbBXkBiRcRR4bpZYDgEhHps4ioR75dCjK5E/dY/AQ==",
+  "firma_algoritmo": "ed25519",
+  "notas": "Beta 0.2.0-beta.2: firmas de ClamAV automaticas diarias en segundo plano, sin cambiar la estetica de Canary Antivirus, solo quitando los dos escudos de arriba a la izquierda y el texto Motor ClamAV de abajo a la izquierda que Sergio rodeo en rojo en su captura; Canary Navegador intenta sandbox primero y solo reintenta degradado sin sandbox si muere al arrancar (queda en el log, falta probarlo en VM); Canary Chat 0.9.9 cifra de extremo a extremo los mensajes entre contactos en el cliente (caja sellada libsodium, clave publica firmada con la identidad en el directorio; el broker MQTT publico solo ve texto cifrado) y la Sala general sigue publica y sin cifrar, diciendolo en la app (probado en seco con broker local y dos identidades desechables; falta prueba en VM entre dos equipos y OK de Sergio, incluida la previa visual que es maqueta sin aprobar). Beta.1 ya fue probada en VM por Sergio y publicada. Canary Navegador 1.1.0 construido y metido en la Beta (renombrado desde el 1.0.9 local porque ya existe una release v1.0.9 distinta publicada en GitHub) (ventana opaca al pintar y no doble instalacion, arreglos de Windows aplicables). Clave publica Ed25519 de Sergio horneada; pendiente su firma del manifiesto final en su PC, prueba en VM de beta.2 y OK de Sergio antes de publicar. Beta separada de Lite; Lite no se toca.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.2/canaryos-beta-0.2.0-beta.2.tar.gz",
+  "postinst": "/usr/local/bin/canaryos-postinst-beta",
+  "reinicio": true,
+  "sha256": "0264be923ef83332e2832944b25cbe86acef23c8a91c9bc274a21c6462dc5b10",
+  "tamano": 16745286,
+  "version": "0.2.0-beta.2"
+}
