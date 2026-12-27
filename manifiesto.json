@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.37: lanzadores de la tienda y de apps instaladas en el Escritorio seguros sin cartel de no confiable de verdad (marca con el bus de la sesion del usuario, homologo del sistema aunque no conste en el registro, registro reparado y sin cartel de tiempo de expiracion). Incluye beta.36. Seco 61/61, captura real X virtual con barra completa, ISO verificada por dentro; captura previa aprobada por Sergio, falta su prueba real en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.37/canaryos-beta-0.1.0-beta.37.tar.gz",
+  "notas": "Beta.38: Speedtest mide de verdad. En la VM de Sergio quedaba el speedtest-cli de Debian de betas viejas y las ordenes del oficial salian unrecognized arguments (foto 115); ahora la ventana detecta el programa instalado y mide con el oficial de Ookla o con el de Debian, proveedor real de cada formato, y la actualizacion migra el paquete viejo al oficial. Incluye beta.37 (lanzadores seguros confirmados por Sergio). Seco 62/62, ISO verificada por dentro; captura previa aprobada por Sergio, falta su prueba real en VM midiendo. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.38/canaryos-beta-0.1.0-beta.38.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "d8055e4547a9551cc1074b087e6c5245b99f9e6c6658e56226bd7b4af27bc137",
-  "tamano": 15880448,
-  "version": "0.1.0-beta.37"
+  "sha256": "e11cf657e21860d097c30cf8c02705d3bece026500132152bec3ac66b891eac4",
+  "tamano": 15892814,
+  "version": "0.1.0-beta.38"
 }

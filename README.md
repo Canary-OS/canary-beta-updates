@@ -17,21 +17,24 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.37.txt` y `HUELLA-ISO-0.1.0-beta.37.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.37.
+- `HUELLA-PAQUETE-0.1.0-beta.38.txt` y `HUELLA-ISO-0.1.0-beta.38.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.38.
 
-## Beta actual: 0.1.0-beta.37
+## Beta actual: 0.1.0-beta.38
 
-- Lanzadores de la tienda y de apps instaladas en el
-  Escritorio seguros sin cartel de no confiable de verdad:
-  marca con el bus de la sesion del usuario, homologo del
-  sistema aunque no conste en el registro de la tienda,
-  registro reparado y sin cartel de tiempo de expiracion.
-- Incluye beta.36 (Speedtest oficial con servidores y
-  proveedor reales, lista oscura con millas).
-- Seco 61/61, captura real en X virtual aprobada por
-  Sergio e ISO verificada por dentro; falta su prueba
-  real en VM.
+- Speedtest mide de verdad: en sistemas que venian de
+  betas viejas quedaba el speedtest-cli de Debian y las
+  ordenes del oficial salian "unrecognized arguments"
+  (foto de Sergio). La ventana detecta el programa
+  instalado y mide con el oficial de Ookla o con el de
+  Debian, proveedor real de cada formato, y la
+  actualizacion migra el paquete viejo al oficial.
+- Incluye beta.37 (lanzadores seguros sin cartel,
+  confirmado por Sergio en su VM) y beta.36 (Speedtest
+  oficial con servidores, lista oscura con millas).
+- Seco 62/62, captura previa aprobada por Sergio e ISO
+  verificada por dentro; falta su prueba real en VM
+  midiendo con su proveedor.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/
