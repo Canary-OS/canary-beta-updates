@@ -1,0 +1,3 @@
+CanaryOS-Beta-0.1.0-beta.35-amd64.iso
+tamano: 1215168512 bytes
+sha256: 84a197c4e672d13c38c3b92fde2343e0dc4229c66f586bc5903188dbf99be1b8

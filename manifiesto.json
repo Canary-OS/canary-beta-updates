@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-26",
-  "notas": "Beta.34: logotipo original de cada app de la tienda en Escritorio e Inicio (Transmission, Minas, Analizador, Energia, fotos 605/604), boton Desinstalar propio en la tienda, menu sin cuadro blanco foto 13d. Incluye beta.33. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.34/canaryos-beta-0.1.0-beta.34.tar.gz",
+  "notas": "Beta.35: Speedtest oficial de Ookla en la tienda (repo packagecloud, comandos de Sergio), fuera speedtest-cli en conflicto, ventana como su imagen con INICIO circular, servidor y proveedor reales del CLI. Incluye beta.34. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.35/canaryos-beta-0.1.0-beta.35.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "d085bc3522b068a8b2bc409e9ae9844bb5b137394a18ee5d8e63883346416ec6",
-  "tamano": 15881984,
-  "version": "0.1.0-beta.34"
+  "sha256": "12aaaa146ea231a6983c95006336ae968e2c922c8c62e968912aa3fadfd682fd",
+  "tamano": 15883492,
+  "version": "0.1.0-beta.35"
 }
