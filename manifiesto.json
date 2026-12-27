@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.39 puente: Speedtest con velocimetro animado como las fotos de Sergio (Conectando con arco que gira, aguja y arco amarillo, escala 0-2-5-10-20-50-150-300-500, PING/BAJADA/SUBIDA, numero en vivo solo con progreso real del programa) y TODAS las apps de Canary actualizables desde Canary Tienda sin actualizar el sistema (Speedtest 1.1.0, Chat, Antivirus, Navegador, Pelicula, Reproductor, Liberar memoria, Este equipo, Administrador de tareas, Opciones de energia y Acerca de, cada una con paquete, version y huella SHA-256; las 131 apps de terceros se actualizan por apt desde la tienda con boton Actualizar cuando apt tenga version mas nueva (142 apps actualizables en total); las piezas del sistema van marcadas Viene con CanaryOS y se actualizan con Canary Update). Un solo Speedtest en la tienda: una unica fila Speedtest con ventana y motor juntos (instalar, actualizar y desinstalar la app completa; el pie de la tienda cuenta el motor pendiente como actualizacion), sin fila Speedtest (oficial) aparte. Incluye beta.38 confirmada por Sergio midiendo con proveedor real y beta.37 lanzadores seguros. Seco 68/68; captura previa aprobada por Sergio, falta su prueba real en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.39/canaryos-beta-0.1.0-beta.39.tar.gz",
+  "notas": "Beta.40 minima: barra de progreso REAL en Canary Tienda al instalar, actualizar y desinstalar (pedido de Sergio), y arreglo del fallo real de beta.39 al desinstalar Speedtest (apt no localizaba el motor sin su repo y pkexec moria sin agente grafico): desinstalar idempotente en orden correcto con dpkg si apt ya no lo localiza, helper validado por sudo sin contrasena, estado a medias con boton Reparar y errores honestos en espanol sin volcar apt/pkexec. Apps de terceros por apt con porcentaje real (APT::Status-Fd); apps de Canary con bytes y fases; sin cifras inventadas; si falla, barra parada en rojo. La tienda no se actualiza a si misma por el canal de apps, por eso beta minima; el catalogo de apps de GitHub queda listo para publicar junto a ella. Incluye beta.39 (un solo Speedtest, 142 apps actualizables). Seco 70/70; falta aprobacion previa de Sergio y su prueba real en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.40/canaryos-beta-0.1.0-beta.40.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "005f073455d7cd17bfbc3c78f522a353680fe203dfbf3b25803965a58f718ce8",
-  "tamano": 16083930,
-  "version": "0.1.0-beta.39"
+  "sha256": "8b75c08e9159927c5624a8c0c5bf5679f0dd0f905aec4aad6161ce9635e17ede",
+  "tamano": 16092994,
+  "version": "0.1.0-beta.40"
 }

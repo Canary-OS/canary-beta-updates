@@ -1,52 +1,52 @@
-# CanaryOS Beta 0.1.0-beta.39
+# CanaryOS Beta 0.1.0-beta.40 — SIN PUBLICAR
 
-Captura previa aprobada por Sergio; falta su prueba real en VM.
-Lite no se toca.
+Falta: aprobación previa de Sergio y su prueba real en VM.
+No subir a GitHub ni a la web hasta su OK. Lite no se toca.
 
 ## Qué trae
 
-- Speedtest con la animación de las fotos 117/118 de Sergio:
-  «Conectando...» con arco que gira y velocímetro con aguja
-  blanca, arco amarillo Canary, escala
-  0-2-5-10-20-50-150-300-500, PING/BAJADA/SUBIDA y número
-  grande en vivo solo con progreso real del programa oficial;
-  con el de Debian la aguja anima sin inventar cifras.
-- Un solo Speedtest en la tienda: una única fila Speedtest
-  con ventana y motor juntos (instalar, actualizar y
-  desinstalar la app completa), sin fila «Speedtest
-  (oficial)» aparte. El pie de la tienda cuenta el motor de
-  Speedtest pendiente como actualización, para no decir
-  «al día» con un Actualizar delante.
-- Todas las apps actualizables desde Canary Tienda sin
-  actualizar el SO. Recuento real del catálogo beta.39:
-  **148 filas = 131 de terceros (apt, con botón Actualizar
-  cuando apt tenga versión más nueva) + 11 propietarias de
-  Canary (paquete con huella: Speedtest, Chat, Antivirus,
-  Navegador, Película, Reproductor, Liberar memoria, Este
-  equipo, Administrador de tareas, Opciones de energía y
-  Acerca de) + 6 piezas del sistema marcadas «Viene con
-  CanaryOS»** (menú/barra, login, bandeja, Update, tienda e
-  instalador: se actualizan con Canary Update por seguridad).
-  Actualizables desde la tienda: **142**.
-- Esta beta es el puente una sola vez: deja la fila de cada
-  app, el catálogo local con los 11 paquetes y cairo de
-  Debian 13 (la base no lo traía y el velocímetro no podía
-  dibujar). Desde beta.39, las apps se actualizan solo por
-  tienda: paquete nuevo + entrada en `catalogo-apps.json`
-  de GitHub (canal propio, sin mezclar con el manifiesto
-  del SO ni con Lite).
+- Barra de progreso REAL en Canary Tienda al instalar,
+  actualizar y desinstalar (pedido de Sergio: «en la tienda
+  se pueda ver una barra de progreso cuando se instala»).
+  - Apps de terceros por apt: porcentaje real de descarga
+    e instalación que cuenta apt por `APT::Status-Fd`
+    (`dlstatus`/`pmstatus`), leído en vivo sin bloquear
+    la ventana.
+  - Apps de Canary: bytes descargados sobre el tamaño del
+    catálogo y fases descargando → verificando la huella →
+    instalando → listo.
+  - Lo que no da porcentaje se enseña como espera animada
+    con su fase, sin cifras inventadas. Si algo falla, la
+    barra se para en rojo y el error queda visible.
+- Beta mínima porque la tienda es pieza del sistema
+  («Viene con CanaryOS») y no puede actualizarse a sí misma
+  por el canal de apps: su destino está en la lista de
+  prohibidos de `canaryos_tienda_actualizaciones.py` por
+  seguridad. El resto de apps sigue actualizándose desde
+  la tienda como en beta.39.
+- Arreglo del fallo real beta.39 al desinstalar Speedtest
+  (foto de Sergio): quitar primero el paquete y después su
+  repo; si apt ya no lo localiza, `dpkg --remove`; idempotente
+  si ya no está; sin pkexec (moría sin agente gráfico en
+  Xfce), helper validado por sudo sin contraseña; si queda
+  a medias la fila dice «Reparar», no «Instalado»; errores
+  honestos en español, detalle en `~/canary-tienda.log`.
+- Catálogo de apps de GitHub listo en
+  `../subida-catalogo-apps/` (11 paquetes validados) para
+  publicar junto a beta.40: la tienda dirá de verdad si hay
+  actualizaciones.
+- Incluye beta.39: un solo Speedtest (ventana+motor),
+  velocímetro animado y 142 apps actualizables por tienda
+  (131 de terceros + 11 de Canary).
 
 ## Archivos
 
-- Paquete: `canaryos-beta-0.1.0-beta.39.tar.gz`,
-  16.083.930 bytes, SHA-256
-  `005f073455d7cd17bfbc3c78f522a353680fe203dfbf3b25803965a58f718ce8`.
-- Manifiesto: `manifiesto.json` (version 0.1.0-beta.39).
-- ISO: 1.215.168.512 bytes, SHA-256
-  `6a4c8cf4be5941fbd8fc02ea47f041b36e15f93276b327db18424bc7b8645d10`,
-  en 4 partes de 303.792.128 bytes + `UNIR-ISO-BETA39.bat`
-  (unión verificada: la huella coincide).
-- Seco 68/68. ISO verificada por dentro al empaquetar
-  (versión beta.39, volid CANARYOS_BETA_390, MBR 55aa,
-  14 setuid, 460 rutas legibles, tienda corregida en el
-  squashfs, sin binario speedtest ni Chrome de captura).
+- Paquete: `canaryos-beta-0.1.0-beta.40.tar.gz`,
+  16.092.994 bytes, SHA-256
+  `8b75c08e9159927c5624a8c0c5bf5679f0dd0f905aec4aad6161ce9635e17ede`.
+- Manifiesto: `manifiesto.json` (version 0.1.0-beta.40).
+- ISO: en construcción, huella en
+  `HUELLA-ISO-0.1.0-beta.40.txt` al terminar.
+- Seco 70/70, con simulación de instalación lenta apt
+  (0/50/100 por fases), descarga Canary por bytes y error
+  de huella sin instalar nada.
