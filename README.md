@@ -1,16 +1,19 @@
-# CanaryOS Beta 0.1.0-beta.42 — previas aprobadas por Sergio
+# CanaryOS Beta 0.1.0-beta.43 — previas aprobadas por Sergio
 
-Previas aprobadas por Sergio; falta su prueba real en VM. Lite no se toca. Beta.41 se conserva.
+Previas aprobadas por Sergio; falta su prueba real en VM. Beta separada de Lite; Lite no se toca. Beta.42 se conserva.
 
 ## Qué trae
 
-- Arreglo menú Inicio (foto 620 de Sergio): las 11 apps fijas enteras, sin Canary Chat cortada ni bloque blanco, fuera las flechas de adorno y enlaces derecha llenando hasta Apagar.
-- Incluye beta.41 (tienda Reparar, antivirus 0.9.6 cuarentena y logo).
+- Menú principal: las 11 apps fijas enteras, más la tienda y las instaladas enteras, sin bloque.
+- Chrome entero.
+- «Todos» sin bloque.
+- Incluye beta.42 y beta.41.
 
 ## Pruebas
-- Seco 76/76. Previas beta42-menu-principal-previa.jpg y beta42-menu-todos-previa.jpg aprobadas por Sergio. Falta prueba real en VM.
-- ISO verificada por dentro, volid CANARYOS_BETA_420, 14 setuid.
+
+- Seco 77. Previas aprobadas por Sergio. Falta prueba real en VM.
 
 ## Archivos
-- Paquete 16610381 bytes SHA-256 135a413927771d63370fade182722469c52df72d488ae8a4070f1491afb8dbb8.
-- ISO 1215168512 bytes SHA-256 396db45f6c36b17f0cf8286a191b876c85305c2309f04a5303b7421ed2a3698e en 4 partes + UNIR.
+
+- Paquete 16625723 bytes SHA-256 f5c329efcc75d61d32a156e9c3163c29472309122367293605e82d0a8f1080c9.
+- ISO 1215168512 bytes SHA-256 4f20745076b5fd8ec87512610cd0fb893f80607783a963d4a6a9fd5f4c806513.
