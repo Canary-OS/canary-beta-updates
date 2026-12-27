@@ -1,11 +1,11 @@
 {
   "canal": "beta",
-  "fecha": "2026-12-26",
-  "notas": "Beta.35: Speedtest oficial de Ookla en la tienda (repo packagecloud, comandos de Sergio), fuera speedtest-cli en conflicto, ventana como su imagen con INICIO circular, servidor y proveedor reales del CLI. Incluye beta.34. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.35/canaryos-beta-0.1.0-beta.35.tar.gz",
+  "fecha": "2026-12-27",
+  "notas": "Beta.36: lanzadores de la tienda en el Escritorio seguros sin cartel de no confiable (Speedtest y todas las apps), Speedtest con servidores en JSON oficial, lista oscura con estrellas y millas como la foto de Sergio, error real visible y proveedor real al medir. Incluye beta.35. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.36/canaryos-beta-0.1.0-beta.36.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "12aaaa146ea231a6983c95006336ae968e2c922c8c62e968912aa3fadfd682fd",
-  "tamano": 15883492,
-  "version": "0.1.0-beta.35"
+  "sha256": "b67d4d939a76e599ee0e66a9eec0ae8ddf8f2fb7be069e339692881716b3344a",
+  "tamano": 15885220,
+  "version": "0.1.0-beta.36"
 }

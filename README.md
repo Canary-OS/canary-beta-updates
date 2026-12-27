@@ -17,16 +17,18 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.35.txt` y `HUELLA-ISO-0.1.0-beta.35.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.35.
+- `HUELLA-PAQUETE-0.1.0-beta.36.txt` y `HUELLA-ISO-0.1.0-beta.36.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.36.
 
-## Beta actual: 0.1.0-beta.35
+## Beta actual: 0.1.0-beta.36
 
-- Speedtest oficial de Ookla en la tienda, con su
-  repo oficial; fuera speedtest-cli en conflicto.
-- Ventana como la imagen de Sergio: INICIO circular,
-  servidor y proveedor reales del CLI oficial.
-- Incluye beta.34.
+- Lanzadores de la tienda en el Escritorio seguros,
+  sin cartel de no confiable: Speedtest y todas las
+  apps instaladas desde la tienda.
+- Speedtest: servidores en JSON oficial, lista oscura
+  con estrellas y millas como la foto de Sergio,
+  error real visible y proveedor real al medir.
+- Incluye beta.35.
 - Seco 60/60, captura real en X virtual e ISO
   verificada por dentro; falta aprobacion de Sergio
   y su prueba real en VM.
