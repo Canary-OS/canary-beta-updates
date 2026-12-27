@@ -17,22 +17,21 @@ solo pasa a Lite lo que ya funciona.
 - El paquete de actualización de cada beta va en las **Releases** de este
   repo, con su tamaño y huella SHA-256 en el manifiesto para comprobar que
   es el de verdad antes de aplicarlo.
-- `HUELLA-PAQUETE-0.1.0-beta.36.txt` y `HUELLA-ISO-0.1.0-beta.36.txt` —
-  tamaño y huella SHA-256 del paquete y de la ISO de la beta.36.
+- `HUELLA-PAQUETE-0.1.0-beta.37.txt` y `HUELLA-ISO-0.1.0-beta.37.txt` —
+  tamaño y huella SHA-256 del paquete y de la ISO de la beta.37.
 
-## Beta actual: 0.1.0-beta.36
+## Beta actual: 0.1.0-beta.37
 
-- Lanzadores de la tienda en el Escritorio seguros,
-  sin cartel de no confiable: Speedtest y todas las
-  apps instaladas desde la tienda.
-- Speedtest: servidores en JSON oficial, lista oscura
-  con estrellas y millas como la foto de Sergio,
-  error real visible y proveedor real al medir.
-- Incluye beta.35.
-- Seco 60/60, captura real en X virtual e ISO
-  verificada por dentro; falta aprobacion de Sergio
-  y su prueba real en VM.
-  Sin publicar en GitHub ni web hasta su aprobacion.
+- Lanzadores de la tienda y de apps instaladas en el
+  Escritorio seguros sin cartel de no confiable de verdad:
+  marca con el bus de la sesion del usuario, homologo del
+  sistema aunque no conste en el registro de la tienda,
+  registro reparado y sin cartel de tiempo de expiracion.
+- Incluye beta.36 (Speedtest oficial con servidores y
+  proveedor reales, lista oscura con millas).
+- Seco 61/61, captura real en X virtual aprobada por
+  Sergio e ISO verificada por dentro; falta su prueba
+  real en VM.
 
 La ISO se descarga desde la página web de actualizaciones:
 https://canary-os.github.io/canary-actualizaciones/

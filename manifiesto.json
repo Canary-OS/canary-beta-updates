@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.36: lanzadores de la tienda en el Escritorio seguros sin cartel de no confiable (Speedtest y todas las apps), Speedtest con servidores en JSON oficial, lista oscura con estrellas y millas como la foto de Sergio, error real visible y proveedor real al medir. Incluye beta.35. Seco 60/60, captura real X virtual con barra completa, ISO verificada por dentro; falta aprobacion de Sergio y su prueba real. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.36/canaryos-beta-0.1.0-beta.36.tar.gz",
+  "notas": "Beta.37: lanzadores de la tienda y de apps instaladas en el Escritorio seguros sin cartel de no confiable de verdad (marca con el bus de la sesion del usuario, homologo del sistema aunque no conste en el registro, registro reparado y sin cartel de tiempo de expiracion). Incluye beta.36. Seco 61/61, captura real X virtual con barra completa, ISO verificada por dentro; captura previa aprobada por Sergio, falta su prueba real en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.37/canaryos-beta-0.1.0-beta.37.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "b67d4d939a76e599ee0e66a9eec0ae8ddf8f2fb7be069e339692881716b3344a",
-  "tamano": 15885220,
-  "version": "0.1.0-beta.36"
+  "sha256": "d8055e4547a9551cc1074b087e6c5245b99f9e6c6658e56226bd7b4af27bc137",
+  "tamano": 15880448,
+  "version": "0.1.0-beta.37"
 }
