@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.43: menu principal con las 11 apps fijas enteras, mas la tienda y las instaladas enteras sin bloque, Chrome entero y Todos sin bloque; incluye beta.42 y beta.41. seco77, previas aprobadas por Sergio; falta la prueba en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.43/canaryos-beta-0.1.0-beta.43.tar.gz",
+  "notas": "Beta.44: menu lleno de apps sin hueco, principal y Todos; incluye beta.43, seco78; previas aprobadas por Sergio; falta la prueba en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.44/canaryos-beta-0.1.0-beta.44.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "f5c329efcc75d61d32a156e9c3163c29472309122367293605e82d0a8f1080c9",
-  "tamano": 16625723,
-  "version": "0.1.0-beta.43"
+  "sha256": "19dea3f89fd8ca2377754d3fb212687aea4b3d2333716becdac8114d7ffa52f7",
+  "tamano": 16607650,
+  "version": "0.1.0-beta.44"
 }
