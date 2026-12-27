@@ -1,7 +1,7 @@
-# CanaryOS Beta 0.1.0-beta.39 — SIN PUBLICAR
+# CanaryOS Beta 0.1.0-beta.39
 
-Falta: aprobación previa de Sergio y su prueba real en VM.
-No subir a GitHub ni a la web hasta su OK. Lite no se toca.
+Captura previa aprobada por Sergio; falta su prueba real en VM.
+Lite no se toca.
 
 ## Qué trae
 
