@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.42: arreglo menu Inicio foto 620 de Sergio (las 11 apps fijas enteras sin Canary Chat cortada ni bloque blanco: alto de lista real alto_col-94, filas que llenan el hueco, barra de desplazamiento oculta de verdad sin reservar 38 px, fuera las flechas de adorno de las filas y enlaces de la derecha llenando hasta Apagar). Incluye beta.41. Seco 76/76. Previas progreso/beta42-menu-principal-previa.jpg y beta42-menu-todos-previa.jpg: previas aprobadas por Sergio, falta su prueba real en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.42/canaryos-beta-0.1.0-beta.42.tar.gz",
+  "notas": "Beta.43: menu principal con las 11 apps fijas enteras, mas la tienda y las instaladas enteras sin bloque, Chrome entero y Todos sin bloque; incluye beta.42 y beta.41. seco77, previas aprobadas por Sergio; falta la prueba en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.43/canaryos-beta-0.1.0-beta.43.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "135a413927771d63370fade182722469c52df72d488ae8a4070f1491afb8dbb8",
-  "tamano": 16610381,
-  "version": "0.1.0-beta.42"
+  "sha256": "f5c329efcc75d61d32a156e9c3163c29472309122367293605e82d0a8f1080c9",
+  "tamano": 16625723,
+  "version": "0.1.0-beta.43"
 }
