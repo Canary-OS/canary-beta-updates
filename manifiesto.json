@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.41 reconstruida: sin bloque blanco al bajar en el menu Inicio en ningun lado (lista izquierda principal y Todos los programas limitada a su final real, y columna derecha cristal con los enlaces llenando hasta Apagar sin hueco); tienda con una sola fila Canary Antivirus con su logo nuevo al buscar antiv (fuera filas ClamAV motor y ClamTK con el mismo icono), boton Reparar si el registro dice una version pero el contenido no coincide con las huellas o faltan archivos nuevos (caso real Sergio: 0.9.6 en el registro, contenido viejo y pie que decia al dia), pie coherente que cuenta todo lo pendiente, y registro solo tras verificar lo instalado; antivirus 0.9.6 completo dentro del sistema con cuarentena y logo unico canario en escudo sin canarios sueltos, catalogo local y registro semilla 0.9.6 coherentes. Incluye beta.40. Seco 75/75, cuarentena 18/18, simulaciones caso Sergio y foto antiv con paquete real, capturas reales X virtual 1600x900 con la barra de abajo completa (tienda antiv Reparar, antivirus cuarentena/logo, menu principal y Todos bajados al final sin bloque en ningun lado; previas Reparar/cuarentena/logo aprobadas por Sergio); falta su prueba real en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.41/canaryos-beta-0.1.0-beta.41.tar.gz",
+  "notas": "Beta.42: arreglo menu Inicio foto 620 de Sergio (las 11 apps fijas enteras sin Canary Chat cortada ni bloque blanco: alto de lista real alto_col-94, filas que llenan el hueco, barra de desplazamiento oculta de verdad sin reservar 38 px, fuera las flechas de adorno de las filas y enlaces de la derecha llenando hasta Apagar). Incluye beta.41. Seco 76/76. Previas progreso/beta42-menu-principal-previa.jpg y beta42-menu-todos-previa.jpg: previas aprobadas por Sergio, falta su prueba real en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.42/canaryos-beta-0.1.0-beta.42.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "80fd79f156ba2d6f8fb267089ebe0d772d570c2f7e9492d22501341c4d6cd7b7",
-  "tamano": 16602588,
-  "version": "0.1.0-beta.41"
+  "sha256": "135a413927771d63370fade182722469c52df72d488ae8a4070f1491afb8dbb8",
+  "tamano": 16610381,
+  "version": "0.1.0-beta.42"
 }
