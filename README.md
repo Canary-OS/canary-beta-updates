@@ -1,17 +1,18 @@
-# CanaryOS Beta 0.1.0-beta.44 — previas aprobadas por Sergio
+# CanaryOS Beta 0.1.0-beta.45 — Tienda con Brasero y Engrampa
 
-Previas aprobadas por Sergio; falta su prueba real en VM. Beta separada de Lite; Lite no se toca. Beta.43 se conserva.
+Previa aprobada por Sergio; falta su prueba real en VM instalando Brasero y Engrampa desde la Tienda. Beta separada de Lite; Lite no se toca. Beta.44 se conserva.
 
 ## Qué trae
 
-- Menú lleno de apps, sin hueco, en el principal y en «Todos».
-- Incluye beta.43.
+- Tienda: Brasero (grabar CD/DVD e imágenes ISO) y Engrampa (ZIP, RAR y más), con acceso en Escritorio al instalar.
+- Iconos originales de Brasero y Engrampa, y originales de paquete para LibreOffice, Kodi, Kdenlive y ClamTK.
+- Incluye beta.44.
 
 ## Pruebas
 
-- Seco 78. Previas aprobadas por Sergio. Falta prueba real en VM.
+- Paquete construido sobre el paquete oficial beta.44 verificado por SHA-256; diferencia limitada a Tienda, lista blanca, iconos y versión. Sintaxis Python y shell comprobada. Falta prueba real en VM de Sergio.
 
 ## Archivos
 
-- Paquete 16607650 bytes SHA-256 19dea3f89fd8ca2377754d3fb212687aea4b3d2333716becdac8114d7ffa52f7.
-- ISO 1215168512 bytes SHA-256 5f5ea27dd58397345d43549b5bcde7ecc90d72c1fea16798cf7b8ac619f608e8.
+- Paquete 16735087 bytes SHA-256 002308fbfae13b83b4a11c41d92b6805362a3b465b6c53c757ff2506e450109d.
+- ISO beta.45 aún no construida.

@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.44: menu lleno de apps sin hueco, principal y Todos; incluye beta.43, seco78; previas aprobadas por Sergio; falta la prueba en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.44/canaryos-beta-0.1.0-beta.44.tar.gz",
+  "notas": "Beta.45: Tienda con Brasero y Engrampa, iconos originales; incluye beta.44; previa aprobada por Sergio; falta su prueba en VM instalando Brasero y Engrampa. Beta separada de Lite; Lite no se toca.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.45/canaryos-beta-0.1.0-beta.45.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "19dea3f89fd8ca2377754d3fb212687aea4b3d2333716becdac8114d7ffa52f7",
-  "tamano": 16607650,
-  "version": "0.1.0-beta.44"
+  "sha256": "002308fbfae13b83b4a11c41d92b6805362a3b465b6c53c757ff2506e450109d",
+  "tamano": 16735087,
+  "version": "0.1.0-beta.45"
 }
