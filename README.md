@@ -1,52 +1,72 @@
-# CanaryOS Beta 0.1.0-beta.40
+# CanaryOS Beta 0.1.0-beta.41 RECONSTRUIDA — lista para publicar
 
-Capturas previas aprobadas por Sergio; falta su prueba real en VM. Lite no se toca.
+Sergio aprobó el arreglo Reparar de la tienda y publicar, y
+antes las previas de cuarentena y logo del antivirus.
+Falta: publicación en GitHub/web (agente principal) y su
+prueba real en VM. Lite no se toca. Sin beta.42 duplicada:
+todo va en esta misma beta.41 reconstruida.
 
 ## Qué trae
 
-- Barra de progreso REAL en Canary Tienda al instalar,
-  actualizar y desinstalar (pedido de Sergio: «en la tienda
-  se pueda ver una barra de progreso cuando se instala»).
-  - Apps de terceros por apt: porcentaje real de descarga
-    e instalación que cuenta apt por `APT::Status-Fd`
-    (`dlstatus`/`pmstatus`), leído en vivo sin bloquear
-    la ventana.
-  - Apps de Canary: bytes descargados sobre el tamaño del
-    catálogo y fases descargando → verificando la huella →
-    instalando → listo.
-  - Lo que no da porcentaje se enseña como espera animada
-    con su fase, sin cifras inventadas. Si algo falla, la
-    barra se para en rojo y el error queda visible.
-- Beta mínima porque la tienda es pieza del sistema
-  («Viene con CanaryOS») y no puede actualizarse a sí misma
-  por el canal de apps: su destino está en la lista de
-  prohibidos de `canaryos_tienda_actualizaciones.py` por
-  seguridad. El resto de apps sigue actualizándose desde
-  la tienda como en beta.39.
-- Arreglo del fallo real beta.39 al desinstalar Speedtest
-  (foto de Sergio): quitar primero el paquete y después su
-  repo; si apt ya no lo localiza, `dpkg --remove`; idempotente
-  si ya no está; sin pkexec (moría sin agente gráfico en
-  Xfce), helper validado por sudo sin contraseña; si queda
-  a medias la fila dice «Reparar», no «Instalado»; errores
-  honestos en español, detalle en `~/canary-tienda.log`.
-- Catálogo de apps de GitHub listo en
-  `../subida-catalogo-apps/` (11 paquetes validados) para
-  publicar junto a beta.40: la tienda dirá de verdad si hay
-  actualizaciones.
-- Incluye beta.39: un solo Speedtest (ventana+motor),
-  velocímetro animado y 142 apps actualizables por tienda
-  (131 de terceros + 11 de Canary).
+- Menú Inicio sin bloque blanco al bajar en ningún lado:
+  lista izquierda (principal y «Todos los programas»)
+  limitada a su final real también al cambiar el valor del
+  scroll, sin flecha de overscroll; columna derecha cristal
+  con los 9 enlaces llenando hasta Apagar, sin hueco vacío
+  entre Ayuda y Apagar (foto menú de Sergio: «bloque blanco
+  aparece en los dos lados»).
+- Tienda buscando «antiv»: UNA sola fila Canary Antivirus
+  con su logo nuevo (fuera las filas ClamAV motor y ClamTK
+  con el mismo icono genérico; el motor va por dentro,
+  como Speedtest ventana+motor). Botón Reparar si el
+  registro dice una versión pero el contenido instalado no
+  coincide con las huellas o faltan archivos nuevos de la
+  versión (foto Sergio: «versión 0.9.6 disponible» con
+  Instalar y pie «están al día»). Las huellas mandan, texto
+  «Quedó a medias», pie coherente que cuenta todo lo
+  pendiente y registro solo tras verificar lo instalado.
+  Sergio no toca terminal: pulsa Reparar en la tienda.
+- Antivirus 0.9.6 completo dentro del sistema: cuarentena
+  entre Historial y Ajustes, logo único canario en escudo
+  (34 título, 96 lateral, sin canarios sueltos), iconos en
+  tienda-iconos, pixmaps e hicolor (16–256), .desktop con
+  Icon absoluto, catálogo local y registro semilla 0.9.6
+  coherentes. Actualizar a beta.41 ya trae 0.9.6 de verdad.
+- Incluye beta.40 (barra de progreso real en la tienda y
+  desinstalar Speedtest arreglado). Tienda: 140 apps
+  actualizables (129 apt + 11 Canary) + 6 sistema.
+
+## Pruebas (sin inventar)
+
+- Seco 75/75, incluida simulación exacta foto «antiv»
+  (registro 0.9.6 + binario viejo + faltan archivos nuevos
+  → Reparar, una fila con logo, pie coherente), simulación
+  caso Sergio con paquete real y menú ambos lados;
+  cuarentena 18/18.
+- Capturas previas reales X virtual 1600x900, barra de
+  abajo completa (no fotos de su VM):
+  `../progreso/beta41-reconstruida-tienda-antiv-previa.jpg`
+  (simulación etiquetada), 
+  `../progreso/beta41-reconstruida-antivirus-cuarentena-previa.jpg`
+  (EICAR de prueba etiquetado),
+  `../progreso/beta41-reconstruida-menu-previa.jpg` y
+  `../progreso/beta41-reconstruida-menu-todos-previa.jpg`
+  (principal y Todos bajados al final, sin bloque en
+  ningún lado; menú principal upper 600 page 554 value 46,
+  Todos upper 850 page 554 value 296).
+- Cartel: `../progreso/beta41-reconstruida-todo-en-una.jpg`.
+- ISO verificada por dentro: beta.41, volid
+  CANARYOS_BETA_410, MBR 55aa, 14 setuid, 476 rutas overlay
+  legibles, tienda/antivirus/menú en squashfs idénticos al
+  árbol, sin binario speedtest/Chrome ni caché apt.
+  Unión de 4 partes verificada contra el SHA de la ISO.
 
 ## Archivos
 
-- Paquete: `canaryos-beta-0.1.0-beta.40.tar.gz`,
-  16.092.994 bytes, SHA-256
-  `8b75c08e9159927c5624a8c0c5bf5679f0dd0f905aec4aad6161ce9635e17ede`.
-- Manifiesto: `manifiesto.json` (version 0.1.0-beta.40).
+- Paquete: `canaryos-beta-0.1.0-beta.41.tar.gz`,
+  16.602.588 bytes, SHA-256
+  `80fd79f156ba2d6f8fb267089ebe0d772d570c2f7e9492d22501341c4d6cd7b7`.
+- Manifiesto: `manifiesto.json` (0.1.0-beta.41).
 - ISO: 1.215.168.512 bytes, SHA-256
-  `9f77d963a5f4b9a44b1e017b1fd6da69bafafeb533fe9042c93756e89ca999f0`,
-  en 4 partes + UNIR-ISO-BETA40.bat.
-- Seco 70/70, con simulación de instalación lenta apt
-  (0/50/100 por fases), descarga Canary por bytes y error
-  de huella sin instalar nada.
+  `a8433b26245fbb12ebcd09d8e54882889c626869c62b5812357b55fdb6d19010`,
+  en 4 partes + `UNIR-ISO-BETA41.bat`.

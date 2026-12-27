@@ -1,11 +1,11 @@
 {
   "canal": "beta",
   "fecha": "2026-12-27",
-  "notas": "Beta.40 minima: barra de progreso REAL en Canary Tienda al instalar, actualizar y desinstalar (pedido de Sergio), y arreglo del fallo real de beta.39 al desinstalar Speedtest (apt no localizaba el motor sin su repo y pkexec moria sin agente grafico): desinstalar idempotente en orden correcto con dpkg si apt ya no lo localiza, helper validado por sudo sin contrasena, estado a medias con boton Reparar y errores honestos en espanol sin volcar apt/pkexec. Apps de terceros por apt con porcentaje real (APT::Status-Fd); apps de Canary con bytes y fases; sin cifras inventadas; si falla, barra parada en rojo. La tienda no se actualiza a si misma por el canal de apps, por eso beta minima; el catalogo de apps de GitHub queda listo para publicar junto a ella. Incluye beta.39 (un solo Speedtest, 142 apps actualizables). Seco 70/70; capturas previas aprobadas por Sergio, falta su prueba real en VM. Beta separada de Lite.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.40/canaryos-beta-0.1.0-beta.40.tar.gz",
+  "notas": "Beta.41 reconstruida: sin bloque blanco al bajar en el menu Inicio en ningun lado (lista izquierda principal y Todos los programas limitada a su final real, y columna derecha cristal con los enlaces llenando hasta Apagar sin hueco); tienda con una sola fila Canary Antivirus con su logo nuevo al buscar antiv (fuera filas ClamAV motor y ClamTK con el mismo icono), boton Reparar si el registro dice una version pero el contenido no coincide con las huellas o faltan archivos nuevos (caso real Sergio: 0.9.6 en el registro, contenido viejo y pie que decia al dia), pie coherente que cuenta todo lo pendiente, y registro solo tras verificar lo instalado; antivirus 0.9.6 completo dentro del sistema con cuarentena y logo unico canario en escudo sin canarios sueltos, catalogo local y registro semilla 0.9.6 coherentes. Incluye beta.40. Seco 75/75, cuarentena 18/18, simulaciones caso Sergio y foto antiv con paquete real, capturas reales X virtual 1600x900 con la barra de abajo completa (tienda antiv Reparar, antivirus cuarentena/logo, menu principal y Todos bajados al final sin bloque en ningun lado; previas Reparar/cuarentena/logo aprobadas por Sergio); falta su prueba real en VM. Beta separada de Lite.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.1.0-beta.41/canaryos-beta-0.1.0-beta.41.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "8b75c08e9159927c5624a8c0c5bf5679f0dd0f905aec4aad6161ce9635e17ede",
-  "tamano": 16092994,
-  "version": "0.1.0-beta.40"
+  "sha256": "80fd79f156ba2d6f8fb267089ebe0d772d570c2f7e9492d22501341c4d6cd7b7",
+  "tamano": 16602588,
+  "version": "0.1.0-beta.41"
 }
