@@ -1,7 +1,6 @@
-# CanaryOS Beta 0.1.0-beta.40 — SIN PUBLICAR
+# CanaryOS Beta 0.1.0-beta.40
 
-Falta: aprobación previa de Sergio y su prueba real en VM.
-No subir a GitHub ni a la web hasta su OK. Lite no se toca.
+Capturas previas aprobadas por Sergio; falta su prueba real en VM. Lite no se toca.
 
 ## Qué trae
 
@@ -45,8 +44,9 @@ No subir a GitHub ni a la web hasta su OK. Lite no se toca.
   16.092.994 bytes, SHA-256
   `8b75c08e9159927c5624a8c0c5bf5679f0dd0f905aec4aad6161ce9635e17ede`.
 - Manifiesto: `manifiesto.json` (version 0.1.0-beta.40).
-- ISO: en construcción, huella en
-  `HUELLA-ISO-0.1.0-beta.40.txt` al terminar.
+- ISO: 1.215.168.512 bytes, SHA-256
+  `9f77d963a5f4b9a44b1e017b1fd6da69bafafeb533fe9042c93756e89ca999f0`,
+  en 4 partes + UNIR-ISO-BETA40.bat.
 - Seco 70/70, con simulación de instalación lenta apt
   (0/50/100 por fases), descarga Canary por bytes y error
   de huella sin instalar nada.
