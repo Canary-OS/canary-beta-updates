@@ -312,33 +312,170 @@
           "destino": "/usr/local/bin/canary-whatsapp-web",
           "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web",
           "modo": 493,
-          "sha256": "9e77504b15d500bce1be685ea8a0907bc7c5ba9903ab6ca9ff9a993b13a315f4"
+          "sha256": "e3d9de5317b9a3961ade2bae261cc7c38e197d34407874ae1d889305f8c3eb84"
         },
         {
           "destino": "/usr/share/applications/canary-whatsapp-web.desktop",
           "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.desktop",
           "modo": 420,
-          "sha256": "c34e8f9c08a25c6dabe5e2f0cc0ee8d51e9b649c317683ff4a63c0be9419f204"
+          "sha256": "97e99df17801594e4b8e4615c98aa66fab3c1d32ed08c6300e3d117b938a0863"
         },
         {
           "destino": "/usr/share/canaryos/tienda-iconos/canary-whatsapp-web.png",
           "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.png",
           "modo": 420,
           "sha256": "f87c92980babd4c3e2bc05737ebd366a0999fb43bf9832d894aa73c29f5b159b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/CanaryWhatsApp",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/CanaryWhatsApp",
+          "modo": 493,
+          "sha256": "fe0133df5417bdc233aaa012e8fe7bceee25859e4f4552e27981892942be0bab"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/LICENSE",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/LICENSE",
+          "modo": 420,
+          "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/LICENSES.chromium.html",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/LICENSES.chromium.html",
+          "modo": 420,
+          "sha256": "5d67aba37acc9e0e0a88546d940ed23f29ea3441aac7dd06dcc08a1b1c93b0a9"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome-sandbox",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome-sandbox",
+          "modo": 493,
+          "sha256": "f839cf63109b54ddbbaaf79ec825aff891c374e6b1f5531173502a150a8eebaf"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_100_percent.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_100_percent.pak",
+          "modo": 420,
+          "sha256": "06828af42cf9909285966c7847ff6d0f6fe9ff0ee033f117f9fb8fbe5eafa54c"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_200_percent.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_200_percent.pak",
+          "modo": 420,
+          "sha256": "690421de9588596ccd2a12eb12c73710ed9fbc17b89717a90f8c9ce8ff8ae059"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/chrome_crashpad_handler",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/chrome_crashpad_handler",
+          "modo": 493,
+          "sha256": "bdb106dad9d5a00b49fc70a637f5369c0abf5d8ab81a1443634b22026b22b3c8"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/icudtl.dat",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/icudtl.dat",
+          "modo": 420,
+          "sha256": "a9f6072e858ea29cb66501847856d403c862f23d03cac2656d1e0fa2865fdc7b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libEGL.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libEGL.so",
+          "modo": 493,
+          "sha256": "a23f218647f1c8bbbf0bb1836b9ab2bf0b2ff6e638418e62f8636afb0428cb34"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libGLESv2.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libGLESv2.so",
+          "modo": 493,
+          "sha256": "6308ac63f0839420e88b103e626626ffc7be0284521ab5fcf8f170e473dffc6d"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libffmpeg.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libffmpeg.so",
+          "modo": 493,
+          "sha256": "cd8be3f96870d510978197e1a3bd607472d10ba35d8fdfa0e2e0ed7194feae57"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libvk_swiftshader.so",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libvk_swiftshader.so",
+          "modo": 493,
+          "sha256": "32adeccb40e03f158db2f4f5e9296262f47e5e602dbede30fc9485a668411f18"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/libvulkan.so.1",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/libvulkan.so.1",
+          "modo": 493,
+          "sha256": "26018c23a7a33528501abb81513fa88e701b5603d7c6b2ca105b39eb3a29bc74"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/en-GB.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/en-GB.pak",
+          "modo": 420,
+          "sha256": "aefb1c0eddb390ad40349bf789b2048404a2c87c4cc4e72d955f4aa01a3c0500"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/en-US.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/en-US.pak",
+          "modo": 420,
+          "sha256": "aeb2af17652d89c4352c0a8e2e0ec23fb69b8c5819544a8e45b566f3adcb530b"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/locales/es.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/locales/es.pak",
+          "modo": 420,
+          "sha256": "791a114049f99c5f694f5934a6758bb09fff2b5481574735b63ea1a6603964e4"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources/app/main.js",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources/app/main.js",
+          "modo": 420,
+          "sha256": "ea1f0b52aaedf210964f371762e6f8cea6093fa5ace88919c3981fda1c660459"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources/app/package.json",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources/app/package.json",
+          "modo": 420,
+          "sha256": "65922c98e12312eec6c5c68abc8b771fb9c7fe01747b995a140ff68fdcf03f00"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/resources.pak",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/resources.pak",
+          "modo": 420,
+          "sha256": "db2d49fbb221914df07776662b83a46f56a9fc86e6a5f74fea1bc637d044e8b0"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/snapshot_blob.bin",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/snapshot_blob.bin",
+          "modo": 420,
+          "sha256": "11af87375bad52a6bde5df59fd493a45bd8c43f1aef65c9bc33c74630aa7f0c6"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/v8_context_snapshot.bin",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/v8_context_snapshot.bin",
+          "modo": 420,
+          "sha256": "454a4552ed60b535ec6d9d46f2b7e867b310f94ee10faff8c63ac62bb8ce4de6"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/version",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/version",
+          "modo": 420,
+          "sha256": "8970b79eecfa43c3efd51a8403359a513fb7b621707b964046e3c9e8e0226157"
+        },
+        {
+          "destino": "/opt/canary-whatsapp/vk_swiftshader_icd.json",
+          "en_paquete": "canary-whatsapp-web-actualizacion/opt/canary-whatsapp/vk_swiftshader_icd.json",
+          "modo": 420,
+          "sha256": "c9eef28b6b984fec220ef0abfecc40b502d46946706e47bfe97707027cb818bd"
         }
       ],
-      "descripcion": "Acceso a WhatsApp Web en Canary Navegador, descargado desde la Tienda (no viene integrado). Se vincula con tu movil.",
+      "descripcion": "WhatsApp como app independiente, con ventana y perfil propios. No pasa por Canary Navegador. Se vincula con tu movil.",
       "id": "canary-whatsapp-web",
-      "nombre": "WhatsApp Web",
-      "paquete_local": "canary-whatsapp-web-actualizacion.tar.gz",
-      "sha256": "2ce6fe87245be953d27e5e583b399b3ad50102a8494199a77f83a950efb254ad",
-      "tamano": 3652,
-      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-whatsapp-web-0.1.0-beta.1/canary-whatsapp-web-actualizacion.tar.gz",
-      "version": "0.1.0-beta.1"
+      "nombre": "WhatsApp",
+      "sha256": "3edf8e697e4309e82652d7eb28ea49d6d491cbb663dd36c5147df025f421d6a0",
+      "tamano": 99952366,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-whatsapp-web-0.2.0-beta.1/canary-whatsapp-web-actualizacion.tar.gz",
+      "version": "0.2.0-beta.1"
     }
   ],
   "canal": "beta",
   "descripcion": "Catalogo de apps propias de CanaryOS Beta. En linea vive en GitHub (canary-beta-updates/main/catalogo-apps.json) y los paquetes en Releases de ese repo, canal propio de cada app sin mezclar con el manifiesto del SO. Esta copia local viaja en el sistema como reserva sin internet; huella comprobada igual.",
-  "firma": "O7WlF7fJINiR8vbXqU/K7MS0vmnXs2fRWOTKZRbTJn2j3e2ATpJBiBD46S85ANT3xx6n5UaWRhJIIPNQWZghCA==",
+  "firma": "z+warZdHnQhAuw3bQqQF4ZQBUH+f211swFJZX/o1I8+o0XGM52iTLCjt4x+W14aiidKX3tT3HpIfc8Ai/4qTAA==",
   "firma_algoritmo": "ed25519"
 }

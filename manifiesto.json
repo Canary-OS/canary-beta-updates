@@ -1,13 +1,13 @@
 {
   "canal": "beta",
   "fecha": "2026-12-29",
-  "firma": "KtyTw+Wh7OoDoAhp0obTQzCtuOK11pF41SJeFJzUD5dC8dLBsdr2K7rCSC2xE8nIA4Fwk+l+TFDzx8oq8GvHCQ==",
+  "firma": "ojyp3VO7VFrdtmWkQqvHsgp2R/1bhObtFLiQwxQ1cmE3QteEGIB67/hFDxhVvTOGFGQ0Vk0Ja7UYXYC6gZJVBQ==",
   "firma_algoritmo": "ed25519",
-  "notas": "Beta 0.2.0-beta.4: Tienda con botones Actualizar/Instalar visibles en Actualizaciones y boton Actualizar todas (foto de Sergio 21:02, 6 actualizaciones sin boton a la vista); suma Canary Control de menores y WhatsApp Web descargables desde la Tienda (no integrados de serie), catalogo local de 13 apps. Acumula beta.3 (vigilante barra v2). Previa aprobada por Sergio. Sin publicar hasta su firma y OK.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.4/canaryos-beta-0.2.0-beta.4.tar.gz",
+  "notas": "Beta 0.2.0-beta.5: WhatsApp como app independiente descargable desde la Tienda (ventana y perfil propios, no pasa por Canary Navegador), Control de menores y WhatsApp en menu Inicio tras instalarlos. Acumula beta.4 (botones Tienda, menores/WhatsApp descargables) y beta.3 (vigilante barra v2). Previa aprobada por Sergio. Sin publicar hasta su firma y OK.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.5/canaryos-beta-0.2.0-beta.5.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "ad303de6284c294453279c7f368abbcf62db3842205b5f06d8e32d5bcfd43abd",
-  "tamano": 16763466,
-  "version": "0.2.0-beta.4"
+  "sha256": "986f3a4361a3b9e43291f1a6e98858d446c0f772af66a9dff5d7cafda1305b15",
+  "tamano": 16766882,
+  "version": "0.2.0-beta.5"
 }
