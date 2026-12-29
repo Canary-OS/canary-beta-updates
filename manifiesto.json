@@ -1,13 +1,13 @@
 {
   "canal": "beta",
   "fecha": "2026-12-29",
-  "firma": "xXlJgZiFcGd/rwnKeuI69dC4WhcO6AO43QRnnredOusoKplDLAxqIr78en6q84K723tRKkkYwkxFRTnWG8WxBQ==",
+  "firma": "KtyTw+Wh7OoDoAhp0obTQzCtuOK11pF41SJeFJzUD5dC8dLBsdr2K7rCSC2xE8nIA4Fwk+l+TFDzx8oq8GvHCQ==",
   "firma_algoritmo": "ed25519",
-  "notas": "Beta 0.2.0-beta.3: vigilante de la barra inferior v2. El v1 de Lite solo miraba si el proceso xfce4-panel vivia; si la ventana quedaba oculta o en otro monitor, la barra no volvia (Dell de Sergio, Lite 1.2.5). El v2 comprueba la ventana real por X11 (visible, ancha, abajo de la principal) y si no esta, fuerza la configuracion y relanza el panel. Primero en Beta por decision de Sergio; a Lite solo tras su OK. Sin publicar hasta su firma y OK.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.3/canaryos-beta-0.2.0-beta.3.tar.gz",
+  "notas": "Beta 0.2.0-beta.4: Tienda con botones Actualizar/Instalar visibles en Actualizaciones y boton Actualizar todas (foto de Sergio 21:02, 6 actualizaciones sin boton a la vista); suma Canary Control de menores y WhatsApp Web descargables desde la Tienda (no integrados de serie), catalogo local de 13 apps. Acumula beta.3 (vigilante barra v2). Previa aprobada por Sergio. Sin publicar hasta su firma y OK.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.4/canaryos-beta-0.2.0-beta.4.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "073d32d5141e1000a40ff4a53b44146b7565e9371b08f9662e7ae5370227f82f",
-  "tamano": 16745825,
-  "version": "0.2.0-beta.3"
+  "sha256": "ad303de6284c294453279c7f368abbcf62db3842205b5f06d8e32d5bcfd43abd",
+  "tamano": 16763466,
+  "version": "0.2.0-beta.4"
 }
