@@ -1,284 +1,344 @@
 {
- "apps": [
-  {
-   "archivos": [
+  "apps": [
     {
-     "destino": "/usr/local/bin/canary-antivirus",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus",
-     "modo": 493,
-     "sha256": "fc434e07d7e05e39532121b6b739e77ee950d249464d3eda0c7b222728cd0095"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-antivirus",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus",
+          "modo": 493,
+          "sha256": "fc434e07d7e05e39532121b6b739e77ee950d249464d3eda0c7b222728cd0095"
+        },
+        {
+          "destino": "/usr/local/bin/canaryos-antivirus-vigilante",
+          "en_paquete": "canary-antivirus-actualizacion/canaryos-antivirus-vigilante",
+          "modo": 493,
+          "sha256": "bcf765d29d00412c02a14c712ac1d1bbdf819cb81d749348d568b339d4c33255"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-cuarentena.jpg",
+          "en_paquete": "canary-antivirus-actualizacion/antivirus-cuarentena.jpg",
+          "modo": 420,
+          "sha256": "cea429b5230bbb0c0da5d62cec0b494376888dac513ef488379ba97aa179c027"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-antivirus.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus.png",
+          "modo": 420,
+          "sha256": "2a2b5fd17401fab6df6bcc05fb0adfe88c46bc90054571c984c96ed9673852b4"
+        },
+        {
+          "destino": "/usr/share/applications/canary-antivirus.desktop",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus.desktop",
+          "modo": 420,
+          "sha256": "c38dbd6c84ae59fbab6ad0e03c8168bcc84590706247c4c3ff4ebe67d18c1b89"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-16.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-16.png",
+          "modo": 420,
+          "sha256": "34d416ba21e17d4161dba335f45c0896211d419239e575d9d481cbf9c069c467"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-24.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-24.png",
+          "modo": 420,
+          "sha256": "a44023f73ce7409f1e093ffd081968ee204c0a3e8bad348d6d54739cc179d521"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-32.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-32.png",
+          "modo": 420,
+          "sha256": "002d95d107ade14ff19b3e5640c1cd59bc45deda16a587ec6b03837f98c74718"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-48.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-48.png",
+          "modo": 420,
+          "sha256": "70893e18c5d600ca8bf150913df3085ac982be0e3869e835ebd7ffd3853ee9f5"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-64.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-64.png",
+          "modo": 420,
+          "sha256": "e14e29e9999de02d87d391a6a09619ce2974d43be98220fea9cd07ec24a4e491"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-128.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-128.png",
+          "modo": 420,
+          "sha256": "2a2b5fd17401fab6df6bcc05fb0adfe88c46bc90054571c984c96ed9673852b4"
+        },
+        {
+          "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-256.png",
+          "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-256.png",
+          "modo": 420,
+          "sha256": "00fc63d6d02353322156b6161b5a33d37ca197c3242e280ef180a709514b0d9f"
+        }
+      ],
+      "descripcion": "Gratis, sin compras ni Premium: zona de cuarentena para apartar amenazas, logo nuevo aprobado como unica identidad (sin canarios sueltos) y proteccion en tiempo real opcional que vigila Descargas y Escritorio y avisa, sin bloquear antes de abrir",
+      "id": "canary-antivirus",
+      "nombre": "Canary Antivirus",
+      "paquete_local": "canary-antivirus-actualizacion.tar.gz",
+      "sha256": "756edca92698769dc875bf3829aac238550cd02696193fad90ff739fd0ec76db",
+      "tamano": 218649,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-antivirus-0.9.6/canary-antivirus-actualizacion.tar.gz",
+      "version": "0.9.6"
     },
     {
-     "destino": "/usr/local/bin/canaryos-antivirus-vigilante",
-     "en_paquete": "canary-antivirus-actualizacion/canaryos-antivirus-vigilante",
-     "modo": 493,
-     "sha256": "bcf765d29d00412c02a14c712ac1d1bbdf819cb81d749348d568b339d4c33255"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-chat",
+          "en_paquete": "canary-chat-actualizacion/canary-chat",
+          "modo": 493,
+          "sha256": "e9b80b407045e99d6e4038925f750cdc9b343aaa837ae7c43ae033fac2f337c6"
+        }
+      ],
+      "descripcion": "Recibe de la web, contador bien, sala con un clic y verificador de identidad",
+      "id": "canary-chat",
+      "nombre": "Canary Chat",
+      "paquete_local": "canary-chat-actualizacion.tar.gz",
+      "sha256": "af18f522b55de1ce5b2eebc8bef2b5d9de36565ac142530ea4025c8b62560db6",
+      "tamano": 21632,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-chat-0.9.9/canary-chat-actualizacion.tar.gz",
+      "version": "0.9.9"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-cuarentena.jpg",
-     "en_paquete": "canary-antivirus-actualizacion/antivirus-cuarentena.jpg",
-     "modo": 420,
-     "sha256": "cea429b5230bbb0c0da5d62cec0b494376888dac513ef488379ba97aa179c027"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-navegador",
+          "en_paquete": "canary-navegador-actualizacion/canary-navegador",
+          "modo": 493,
+          "sha256": "8af7694e2e5e767d21c3e73e933dfbd22ca157e08522d32f64f934d8e3729106"
+        }
+      ],
+      "descripcion": "El navegador de CanaryOS, con bloqueador e incognito. Por tienda se actualiza su lanzador; el motor llega con el sistema.",
+      "id": "canary-navegador",
+      "nombre": "Canary Navegador",
+      "paquete_local": "canary-navegador-actualizacion.tar.gz",
+      "sha256": "d14f6b675750be3b029b54df77d2db0622390d3ef7871d94f924411619f1ec17",
+      "tamano": 4019,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-navegador-1.1.0/canary-navegador-actualizacion.tar.gz",
+      "version": "1.1.0"
     },
     {
-     "destino": "/usr/share/canaryos/tienda-iconos/canary-antivirus.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus.png",
-     "modo": 420,
-     "sha256": "2a2b5fd17401fab6df6bcc05fb0adfe88c46bc90054571c984c96ed9673852b4"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-pelicula",
+          "en_paquete": "canary-pelicula-actualizacion/canary-pelicula",
+          "modo": 493,
+          "sha256": "9d8e87dc3d468c1cd65ba5da501fddf6dc06e6926f2e68e672ca1c9f60627e0d"
+        }
+      ],
+      "descripcion": "Tus peliculas locales con portadas, estilo Jellyfin.",
+      "id": "canary-pelicula",
+      "nombre": "Canary Película",
+      "paquete_local": "canary-pelicula-actualizacion.tar.gz",
+      "sha256": "6b854d33108081f21c8a4e8970ef3337891d1989af44571f671f31f121fb8170",
+      "tamano": 3329,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-pelicula-1.1.5/canary-pelicula-actualizacion.tar.gz",
+      "version": "1.1.5"
     },
     {
-     "destino": "/usr/share/applications/canary-antivirus.desktop",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus.desktop",
-     "modo": 420,
-     "sha256": "c38dbd6c84ae59fbab6ad0e03c8168bcc84590706247c4c3ff4ebe67d18c1b89"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-reproductor",
+          "en_paquete": "canary-reproductor-actualizacion/canary-reproductor",
+          "modo": 493,
+          "sha256": "92db0e95bd633b36d261ae65f57d1c072755f2850a7288a65202e89273ef1b09"
+        }
+      ],
+      "descripcion": "Video y musica de CanaryOS.",
+      "id": "canary-reproductor",
+      "nombre": "Canary Reproductor",
+      "paquete_local": "canary-reproductor-actualizacion.tar.gz",
+      "sha256": "77b6bee8c3f18a5395aad85bc347cbe6ccaa1a8d16e756a3ff66c4d4edad72e7",
+      "tamano": 4540,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-reproductor-0.8.4/canary-reproductor-actualizacion.tar.gz",
+      "version": "0.8.4"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-16.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-16.png",
-     "modo": 420,
-     "sha256": "34d416ba21e17d4161dba335f45c0896211d419239e575d9d481cbf9c069c467"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canaryos-acerca-de",
+          "en_paquete": "canaryos-acerca-de-actualizacion/canaryos-acerca-de",
+          "modo": 493,
+          "sha256": "f7d97415af074d9ac2b4887e16d71e7f39e048e0592829c68a091b5c3a6ad057"
+        }
+      ],
+      "descripcion": "La version de tu CanaryOS, sin buscarla.",
+      "id": "canaryos-acerca-de",
+      "nombre": "Acerca de CanaryOS",
+      "paquete_local": "canaryos-acerca-de-actualizacion.tar.gz",
+      "sha256": "e468a28bd19fdc769abec8e0668cdc210e2a7e4434d6932822e37a09f67d3429",
+      "tamano": 1027,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-acerca-de-0.9.2/canaryos-acerca-de-actualizacion.tar.gz",
+      "version": "0.9.2"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-24.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-24.png",
-     "modo": 420,
-     "sha256": "a44023f73ce7409f1e093ffd081968ee204c0a3e8bad348d6d54739cc179d521"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canaryos-energia",
+          "en_paquete": "canaryos-energia-actualizacion/canaryos-energia",
+          "modo": 493,
+          "sha256": "a307f98db783dc8f74eaf1fcff208d2c9906507fac220e60637ed47d6f6d40c9"
+        },
+        {
+          "destino": "/usr/local/bin/canaryos-energia-apply",
+          "en_paquete": "canaryos-energia-actualizacion/canaryos-energia-apply",
+          "modo": 493,
+          "sha256": "e7a17ffb22002e456685fd09119bfdf0a010d34ddbe69c7da5cd81904cb27a42"
+        }
+      ],
+      "descripcion": "Planes de energia, pantalla y suspension.",
+      "id": "canaryos-energia",
+      "nombre": "Opciones de energía",
+      "paquete_local": "canaryos-energia-actualizacion.tar.gz",
+      "sha256": "d16930ffdf98c0d9585143e9fef355535ae443cd85ad9f7041fffc339a65251f",
+      "tamano": 2577,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-energia-0.9.4/canaryos-energia-actualizacion.tar.gz",
+      "version": "0.9.4"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-32.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-32.png",
-     "modo": 420,
-     "sha256": "002d95d107ade14ff19b3e5640c1cd59bc45deda16a587ec6b03837f98c74718"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canaryos-equipo",
+          "en_paquete": "canaryos-equipo-actualizacion/canaryos-equipo",
+          "modo": 493,
+          "sha256": "25e89183422fa7d7d82c7b6c55add6965eaa9ab17d6997a132102e6d02bde845"
+        }
+      ],
+      "descripcion": "Tus discos y carpetas, como en Windows.",
+      "id": "canaryos-equipo",
+      "nombre": "Este equipo",
+      "paquete_local": "canaryos-equipo-actualizacion.tar.gz",
+      "sha256": "60ba5ec32c066858bda1c039e1f08195ac0b716730a3d84af5a259dccb1a6d91",
+      "tamano": 3898,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-equipo-1.0.0/canaryos-equipo-actualizacion.tar.gz",
+      "version": "1.0.0"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-48.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-48.png",
-     "modo": 420,
-     "sha256": "70893e18c5d600ca8bf150913df3085ac982be0e3869e835ebd7ffd3853ee9f5"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canaryos-liberar-memoria",
+          "en_paquete": "canaryos-liberar-memoria-actualizacion/canaryos-liberar-memoria",
+          "modo": 493,
+          "sha256": "36e4f893ae08f4f124ac2e716ef813fdbdf6f03c4211ea2f5f477e2ee4de74c9"
+        },
+        {
+          "destino": "/usr/local/bin/canaryos-drop-caches",
+          "en_paquete": "canaryos-liberar-memoria-actualizacion/canaryos-drop-caches",
+          "modo": 493,
+          "sha256": "c37a58e23a9360a6903ab8808a75acb9a0e87e86fccf4ac217184a760bccb4a0"
+        }
+      ],
+      "descripcion": "Limpiar la cache de memoria RAM.",
+      "id": "canaryos-liberar-memoria",
+      "nombre": "Liberar memoria",
+      "paquete_local": "canaryos-liberar-memoria-actualizacion.tar.gz",
+      "sha256": "e8a09012ac67cbd1952d171dadae0520a569a62b4501a900ce8d2b8556aa1abe",
+      "tamano": 566,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-liberar-memoria-1.0.0/canaryos-liberar-memoria-actualizacion.tar.gz",
+      "version": "1.0.0"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-64.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-64.png",
-     "modo": 420,
-     "sha256": "e14e29e9999de02d87d391a6a09619ce2974d43be98220fea9cd07ec24a4e491"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canaryos-tareas",
+          "en_paquete": "canaryos-tareas-actualizacion/canaryos-tareas",
+          "modo": 493,
+          "sha256": "eb560f9d301b2868d371c5a59b34c81e06a50be6d4a4d3674be69e962651089b"
+        }
+      ],
+      "descripcion": "Procesos y rendimiento en vivo.",
+      "id": "canaryos-tareas",
+      "nombre": "Administrador de tareas",
+      "paquete_local": "canaryos-tareas-actualizacion.tar.gz",
+      "sha256": "08b7bb8821c502c9cafc3415c09fb4310e8c472241058e164f9355624d76a5ce",
+      "tamano": 6211,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-tareas-1.0.0/canaryos-tareas-actualizacion.tar.gz",
+      "version": "1.0.0"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-128.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-128.png",
-     "modo": 420,
-     "sha256": "2a2b5fd17401fab6df6bcc05fb0adfe88c46bc90054571c984c96ed9673852b4"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-speedtest",
+          "en_paquete": "canary-speedtest-actualizacion/canary-speedtest",
+          "modo": 493,
+          "sha256": "37eeb10bff50339202b88c31210c97712fa25fa823fb5499098a02f171c49f12"
+        }
+      ],
+      "descripcion": "Velocimetro animado como la app de Windows, con el motor oficial de Ookla: ventana y motor juntos en una sola fila de la tienda. Conectando, aguja y arco, PING/BAJADA/SUBIDA y numero en vivo solo con progreso real. Se instala, actualiza y desinstala desde la tienda sin actualizar el sistema.",
+      "id": "canary-speedtest",
+      "nombre": "Speedtest",
+      "paquete_local": "canary-speedtest-actualizacion.tar.gz",
+      "sha256": "2544687fe338e698a4896c4596962e3980c2c71b1a4107719cf05624ebdbe722",
+      "tamano": 10810,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-speedtest-1.1.0/canary-speedtest-actualizacion.tar.gz",
+      "version": "1.1.0"
     },
     {
-     "destino": "/usr/share/canaryos/antivirus-iconos/canary-antivirus-256.png",
-     "en_paquete": "canary-antivirus-actualizacion/canary-antivirus-256.png",
-     "modo": 420,
-     "sha256": "00fc63d6d02353322156b6161b5a33d37ca197c3242e280ef180a709514b0d9f"
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-control-menores",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores",
+          "modo": 493,
+          "sha256": "f52324938ca6f6d240466d47b8debe76985c774750f22a1e42bcb8cf6b0eaafc"
+        },
+        {
+          "destino": "/usr/share/applications/canary-control-menores.desktop",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores.desktop",
+          "modo": 420,
+          "sha256": "35a647110a1ac105b7cf67bc2110ce9b85bcd54be02e0aa09c5d705f360480a4"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-control-menores.png",
+          "en_paquete": "canary-control-menores-actualizacion/canary-control-menores.png",
+          "modo": 420,
+          "sha256": "1a08ba79b916771b6299556f830f929bfcd46c549fac5ee7dd95907300d8f876"
+        }
+      ],
+      "descripcion": "Descargable, no impuesto: PIN de adulto, horario permitido, limite diario y apps que se cierran fuera de horario. Nunca cierra la sesion.",
+      "id": "canary-control-menores",
+      "nombre": "Canary Control de menores",
+      "paquete_local": "canary-control-menores-actualizacion.tar.gz",
+      "sha256": "973bfde672fa8cc63ac07c336fe35a02830ea1f848f2f06f1b789ecf1c8df0d9",
+      "tamano": 6492,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-control-menores-0.1.0-beta.1/canary-control-menores-actualizacion.tar.gz",
+      "version": "0.1.0-beta.1"
+    },
+    {
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-whatsapp-web",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web",
+          "modo": 493,
+          "sha256": "9e77504b15d500bce1be685ea8a0907bc7c5ba9903ab6ca9ff9a993b13a315f4"
+        },
+        {
+          "destino": "/usr/share/applications/canary-whatsapp-web.desktop",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.desktop",
+          "modo": 420,
+          "sha256": "c34e8f9c08a25c6dabe5e2f0cc0ee8d51e9b649c317683ff4a63c0be9419f204"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-whatsapp-web.png",
+          "en_paquete": "canary-whatsapp-web-actualizacion/canary-whatsapp-web.png",
+          "modo": 420,
+          "sha256": "f87c92980babd4c3e2bc05737ebd366a0999fb43bf9832d894aa73c29f5b159b"
+        }
+      ],
+      "descripcion": "Acceso a WhatsApp Web en Canary Navegador, descargado desde la Tienda (no viene integrado). Se vincula con tu movil.",
+      "id": "canary-whatsapp-web",
+      "nombre": "WhatsApp Web",
+      "paquete_local": "canary-whatsapp-web-actualizacion.tar.gz",
+      "sha256": "2ce6fe87245be953d27e5e583b399b3ad50102a8494199a77f83a950efb254ad",
+      "tamano": 3652,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-whatsapp-web-0.1.0-beta.1/canary-whatsapp-web-actualizacion.tar.gz",
+      "version": "0.1.0-beta.1"
     }
-   ],
-   "descripcion": "Gratis, sin compras ni Premium: zona de cuarentena para apartar amenazas, logo nuevo aprobado como unica identidad (sin canarios sueltos) y proteccion en tiempo real opcional que vigila Descargas y Escritorio y avisa, sin bloquear antes de abrir",
-   "id": "canary-antivirus",
-   "nombre": "Canary Antivirus",
-   "paquete_local": "canary-antivirus-actualizacion.tar.gz",
-   "sha256": "756edca92698769dc875bf3829aac238550cd02696193fad90ff739fd0ec76db",
-   "tamano": 218649,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-antivirus-0.9.6/canary-antivirus-actualizacion.tar.gz",
-   "version": "0.9.6"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canary-chat",
-     "en_paquete": "canary-chat-actualizacion/canary-chat",
-     "modo": 493,
-     "sha256": "e9b80b407045e99d6e4038925f750cdc9b343aaa837ae7c43ae033fac2f337c6"
-    }
-   ],
-   "descripcion": "Recibe de la web, contador bien, sala con un clic y verificador de identidad",
-   "id": "canary-chat",
-   "nombre": "Canary Chat",
-   "paquete_local": "canary-chat-actualizacion.tar.gz",
-   "sha256": "af18f522b55de1ce5b2eebc8bef2b5d9de36565ac142530ea4025c8b62560db6",
-   "tamano": 21632,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-chat-0.9.9/canary-chat-actualizacion.tar.gz",
-   "version": "0.9.9"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canary-navegador",
-     "en_paquete": "canary-navegador-actualizacion/canary-navegador",
-     "modo": 493,
-     "sha256": "8af7694e2e5e767d21c3e73e933dfbd22ca157e08522d32f64f934d8e3729106"
-    }
-   ],
-   "descripcion": "El navegador de CanaryOS, con bloqueador e incognito. Por tienda se actualiza su lanzador; el motor llega con el sistema.",
-   "id": "canary-navegador",
-   "nombre": "Canary Navegador",
-   "paquete_local": "canary-navegador-actualizacion.tar.gz",
-   "sha256": "d14f6b675750be3b029b54df77d2db0622390d3ef7871d94f924411619f1ec17",
-   "tamano": 4019,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-navegador-1.0.8/canary-navegador-actualizacion.tar.gz",
-   "version": "1.0.8"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canary-pelicula",
-     "en_paquete": "canary-pelicula-actualizacion/canary-pelicula",
-     "modo": 493,
-     "sha256": "9d8e87dc3d468c1cd65ba5da501fddf6dc06e6926f2e68e672ca1c9f60627e0d"
-    }
-   ],
-   "descripcion": "Tus peliculas locales con portadas, estilo Jellyfin.",
-   "id": "canary-pelicula",
-   "nombre": "Canary Película",
-   "paquete_local": "canary-pelicula-actualizacion.tar.gz",
-   "sha256": "6b854d33108081f21c8a4e8970ef3337891d1989af44571f671f31f121fb8170",
-   "tamano": 3329,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-pelicula-1.1.5/canary-pelicula-actualizacion.tar.gz",
-   "version": "1.1.5"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canary-reproductor",
-     "en_paquete": "canary-reproductor-actualizacion/canary-reproductor",
-     "modo": 493,
-     "sha256": "92db0e95bd633b36d261ae65f57d1c072755f2850a7288a65202e89273ef1b09"
-    }
-   ],
-   "descripcion": "Video y musica de CanaryOS.",
-   "id": "canary-reproductor",
-   "nombre": "Canary Reproductor",
-   "paquete_local": "canary-reproductor-actualizacion.tar.gz",
-   "sha256": "77b6bee8c3f18a5395aad85bc347cbe6ccaa1a8d16e756a3ff66c4d4edad72e7",
-   "tamano": 4540,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-reproductor-0.8.4/canary-reproductor-actualizacion.tar.gz",
-   "version": "0.8.4"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canaryos-acerca-de",
-     "en_paquete": "canaryos-acerca-de-actualizacion/canaryos-acerca-de",
-     "modo": 493,
-     "sha256": "f7d97415af074d9ac2b4887e16d71e7f39e048e0592829c68a091b5c3a6ad057"
-    }
-   ],
-   "descripcion": "La version de tu CanaryOS, sin buscarla.",
-   "id": "canaryos-acerca-de",
-   "nombre": "Acerca de CanaryOS",
-   "paquete_local": "canaryos-acerca-de-actualizacion.tar.gz",
-   "sha256": "e468a28bd19fdc769abec8e0668cdc210e2a7e4434d6932822e37a09f67d3429",
-   "tamano": 1027,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-acerca-de-0.9.2/canaryos-acerca-de-actualizacion.tar.gz",
-   "version": "0.9.2"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canaryos-energia",
-     "en_paquete": "canaryos-energia-actualizacion/canaryos-energia",
-     "modo": 493,
-     "sha256": "a307f98db783dc8f74eaf1fcff208d2c9906507fac220e60637ed47d6f6d40c9"
-    },
-    {
-     "destino": "/usr/local/bin/canaryos-energia-apply",
-     "en_paquete": "canaryos-energia-actualizacion/canaryos-energia-apply",
-     "modo": 493,
-     "sha256": "e7a17ffb22002e456685fd09119bfdf0a010d34ddbe69c7da5cd81904cb27a42"
-    }
-   ],
-   "descripcion": "Planes de energia, pantalla y suspension.",
-   "id": "canaryos-energia",
-   "nombre": "Opciones de energía",
-   "paquete_local": "canaryos-energia-actualizacion.tar.gz",
-   "sha256": "d16930ffdf98c0d9585143e9fef355535ae443cd85ad9f7041fffc339a65251f",
-   "tamano": 2577,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-energia-0.9.4/canaryos-energia-actualizacion.tar.gz",
-   "version": "0.9.4"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canaryos-equipo",
-     "en_paquete": "canaryos-equipo-actualizacion/canaryos-equipo",
-     "modo": 493,
-     "sha256": "25e89183422fa7d7d82c7b6c55add6965eaa9ab17d6997a132102e6d02bde845"
-    }
-   ],
-   "descripcion": "Tus discos y carpetas, como en Windows.",
-   "id": "canaryos-equipo",
-   "nombre": "Este equipo",
-   "paquete_local": "canaryos-equipo-actualizacion.tar.gz",
-   "sha256": "60ba5ec32c066858bda1c039e1f08195ac0b716730a3d84af5a259dccb1a6d91",
-   "tamano": 3898,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-equipo-1.0.0/canaryos-equipo-actualizacion.tar.gz",
-   "version": "1.0.0"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canaryos-liberar-memoria",
-     "en_paquete": "canaryos-liberar-memoria-actualizacion/canaryos-liberar-memoria",
-     "modo": 493,
-     "sha256": "36e4f893ae08f4f124ac2e716ef813fdbdf6f03c4211ea2f5f477e2ee4de74c9"
-    },
-    {
-     "destino": "/usr/local/bin/canaryos-drop-caches",
-     "en_paquete": "canaryos-liberar-memoria-actualizacion/canaryos-drop-caches",
-     "modo": 493,
-     "sha256": "c37a58e23a9360a6903ab8808a75acb9a0e87e86fccf4ac217184a760bccb4a0"
-    }
-   ],
-   "descripcion": "Limpiar la cache de memoria RAM.",
-   "id": "canaryos-liberar-memoria",
-   "nombre": "Liberar memoria",
-   "paquete_local": "canaryos-liberar-memoria-actualizacion.tar.gz",
-   "sha256": "e8a09012ac67cbd1952d171dadae0520a569a62b4501a900ce8d2b8556aa1abe",
-   "tamano": 566,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-liberar-memoria-1.0.0/canaryos-liberar-memoria-actualizacion.tar.gz",
-   "version": "1.0.0"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canaryos-tareas",
-     "en_paquete": "canaryos-tareas-actualizacion/canaryos-tareas",
-     "modo": 493,
-     "sha256": "eb560f9d301b2868d371c5a59b34c81e06a50be6d4a4d3674be69e962651089b"
-    }
-   ],
-   "descripcion": "Procesos y rendimiento en vivo.",
-   "id": "canaryos-tareas",
-   "nombre": "Administrador de tareas",
-   "paquete_local": "canaryos-tareas-actualizacion.tar.gz",
-   "sha256": "08b7bb8821c502c9cafc3415c09fb4310e8c472241058e164f9355624d76a5ce",
-   "tamano": 6211,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canaryos-tareas-1.0.0/canaryos-tareas-actualizacion.tar.gz",
-   "version": "1.0.0"
-  },
-  {
-   "archivos": [
-    {
-     "destino": "/usr/local/bin/canary-speedtest",
-     "en_paquete": "canary-speedtest-actualizacion/canary-speedtest",
-     "modo": 493,
-     "sha256": "37eeb10bff50339202b88c31210c97712fa25fa823fb5499098a02f171c49f12"
-    }
-   ],
-   "descripcion": "Velocimetro animado como la app de Windows, con el motor oficial de Ookla: ventana y motor juntos en una sola fila de la tienda. Conectando, aguja y arco, PING/BAJADA/SUBIDA y numero en vivo solo con progreso real. Se instala, actualiza y desinstala desde la tienda sin actualizar el sistema.",
-   "id": "canary-speedtest",
-   "nombre": "Speedtest",
-   "paquete_local": "canary-speedtest-actualizacion.tar.gz",
-   "sha256": "2544687fe338e698a4896c4596962e3980c2c71b1a4107719cf05624ebdbe722",
-   "tamano": 10810,
-   "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-speedtest-1.1.0/canary-speedtest-actualizacion.tar.gz",
-   "version": "1.1.0"
-  }
- ],
- "canal": "beta",
- "descripcion": "Catalogo de apps propias de CanaryOS Beta: la tienda actualiza cada app desde aqui sin actualizar el sistema. Paquetes en Releases de canary-beta-updates, huella SHA-256 obligatoria.",
- "firma": null,
- "firma_algoritmo": "ed25519"
+  ],
+  "canal": "beta",
+  "descripcion": "Catalogo de apps propias de CanaryOS Beta. En linea vive en GitHub (canary-beta-updates/main/catalogo-apps.json) y los paquetes en Releases de ese repo, canal propio de cada app sin mezclar con el manifiesto del SO. Esta copia local viaja en el sistema como reserva sin internet; huella comprobada igual.",
+  "firma": "O7WlF7fJINiR8vbXqU/K7MS0vmnXs2fRWOTKZRbTJn2j3e2ATpJBiBD46S85ANT3xx6n5UaWRhJIIPNQWZghCA==",
+  "firma_algoritmo": "ed25519"
 }
