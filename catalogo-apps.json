@@ -472,10 +472,46 @@
       "tamano": 99952366,
       "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-whatsapp-web-0.2.0-beta.1/canary-whatsapp-web-actualizacion.tar.gz",
       "version": "0.2.0-beta.1"
+    },
+    {
+      "archivos": [
+        {
+          "destino": "/usr/local/bin/canary-filtro-web",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web",
+          "modo": 493,
+          "sha256": "1b12296ae15f36881cf928b0639d50f422f09fcc0463e266515f0f20e3ac4455"
+        },
+        {
+          "destino": "/usr/local/bin/canary-filtro-web-apply",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web-apply",
+          "modo": 493,
+          "sha256": "035cbfd767c9110d852b4846281d5e1e55c9476ba9007ffe337b179f53a57915"
+        },
+        {
+          "destino": "/usr/share/applications/canary-filtro-web.desktop",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web.desktop",
+          "modo": 420,
+          "sha256": "f2ee43103dcb422680b7c0fd2d6ac6692918fb12100761339f99b9325a7d8c53"
+        },
+        {
+          "destino": "/usr/share/canaryos/tienda-iconos/canary-filtro-web.png",
+          "en_paquete": "canary-filtro-web-actualizacion/canary-filtro-web.png",
+          "modo": 420,
+          "sha256": "db7baacd60c0fec3f308dbc79ee385fd052d288f504e9d79d5b868ab81b393b3"
+        }
+      ],
+      "descripcion": "Bloquea páginas para adultos en todo el equipo (DNS familiar de Cloudflare; también malware y phishing, y fuerza la búsqueda segura en buscadores públicos). Puedes añadir dominios manuales con PIN (ese dominio y su www). Se descarga, no viene impuesto.",
+      "id": "canary-filtro-web",
+      "nombre": "Canary Filtro Web",
+      "paquete_local": "canary-filtro-web-actualizacion.tar.gz",
+      "sha256": "b0ce33840cf8d902d23d5fbe439f981f1831e38a7422edfe2005eac3507bb7e9",
+      "tamano": 13248,
+      "url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/canary-filtro-web-0.1.0-beta.1/canary-filtro-web-actualizacion.tar.gz",
+      "version": "0.1.0-beta.1"
     }
   ],
   "canal": "beta",
   "descripcion": "Catalogo de apps propias de CanaryOS Beta. En linea vive en GitHub (canary-beta-updates/main/catalogo-apps.json) y los paquetes en Releases de ese repo, canal propio de cada app sin mezclar con el manifiesto del SO. Esta copia local viaja en el sistema como reserva sin internet; huella comprobada igual.",
-  "firma": "z+warZdHnQhAuw3bQqQF4ZQBUH+f211swFJZX/o1I8+o0XGM52iTLCjt4x+W14aiidKX3tT3HpIfc8Ai/4qTAA==",
+  "firma": "Gtxelzyghuk6vDrhIG/4AeRvfUpgXXd+7WO7ud98DYqjEIcLW59G8JaG2icq9iiOralTNUJI0cuVdnsha6SyDw==",
   "firma_algoritmo": "ed25519"
 }

@@ -1,13 +1,13 @@
 {
   "canal": "beta",
   "fecha": "2026-12-29",
-  "firma": "hmFH0Qn1naFf1v4fMWVKYvakufQtZ0VWqCYuN5UOXmEQ0hVK6Q2p/wzv269h9mudaz4CPGgUp9F7eh8RJcVXAw==",
+  "firma": "bLMdO5xTaeN/tZWX2tC56U2syJU6B1DXvGDvYjpXYVMm3Bd37Ke7F+Tdr9pfoWSMM1z0h+b5sqNijqKbTHsdCw==",
   "firma_algoritmo": "ed25519",
-  "notas": "Beta 0.2.0-beta.7: barra inferior fija sin parpadeo. Vigilante v3: no mata el panel en reposo/blank ni al despertar (gracia 60 s), repara autohide/posicion/salida en sitio via xfconf y solo relanza una vez si el proceso murio o la ventana sigue ausente tras reparar y esperar. Acumula beta.6. Previa maqueta pendiente de OK de Sergio; sin publicar hasta su firma y OK.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.7/canaryos-beta-0.2.0-beta.7.tar.gz",
+  "notas": "Beta 0.2.0-beta.8: Canary Filtro Web descargable en la Tienda (bloquea paginas para adultos en todo el equipo con DNS familiar de Cloudflare; tambien malware/phishing y busqueda segura forzada en buscadores publicos, dominios manuales con PIN (exacto + www), restaurar DNS/hosts al desactivar/desinstalar). Acumula beta.7. Previa maqueta pendiente de OK de Sergio; sin publicar hasta su firma y OK.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.8/canaryos-beta-0.2.0-beta.8.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "417ae25fe3356784a88e31aab9512f36a3ffa70f31f06d353f376de2d2af56cf",
-  "tamano": 16764589,
-  "version": "0.2.0-beta.7"
+  "sha256": "ee57292ce177021dfb7ea158b7345ce716f1d48d44025652d3ae65410b2ee3a2",
+  "tamano": 16785252,
+  "version": "0.2.0-beta.8"
 }
