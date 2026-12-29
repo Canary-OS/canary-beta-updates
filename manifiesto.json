@@ -1,13 +1,13 @@
 {
   "canal": "beta",
   "fecha": "2026-12-29",
-  "firma": "kNpv1Nk+qUoni0qh2C5DUOYSFwG1yC2HRONnShEU6qHa07QjehNHX8lcK6xQXeG6VqvFHIU1JEaBgMzHVlwHCA==",
+  "firma": "hmFH0Qn1naFf1v4fMWVKYvakufQtZ0VWqCYuN5UOXmEQ0hVK6Q2p/wzv269h9mudaz4CPGgUp9F7eh8RJcVXAw==",
   "firma_algoritmo": "ed25519",
-  "notas": "Beta 0.2.0-beta.6: sin apps duplicadas en Escritorio e Inicio (un solo icono por app: fuera baobab/evince junto a Analizador/Visor y Writer/Calc/Impress sueltos junto a LibreOffice; limpieza solo de lanzadores puestos por CanaryOS). Acumula beta.5 (WhatsApp app independiente, menores/WhatsApp en Inicio), beta.4 (botones Tienda) y beta.3 (vigilante barra v2). Previa aprobada por Sergio. Sin publicar hasta su firma y OK.",
-  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.6/canaryos-beta-0.2.0-beta.6.tar.gz",
+  "notas": "Beta 0.2.0-beta.7: barra inferior fija sin parpadeo. Vigilante v3: no mata el panel en reposo/blank ni al despertar (gracia 60 s), repara autohide/posicion/salida en sitio via xfconf y solo relanza una vez si el proceso murio o la ventana sigue ausente tras reparar y esperar. Acumula beta.6. Previa maqueta pendiente de OK de Sergio; sin publicar hasta su firma y OK.",
+  "paquete_url": "https://github.com/Canary-OS/canary-beta-updates/releases/download/v0.2.0-beta.7/canaryos-beta-0.2.0-beta.7.tar.gz",
   "postinst": "/usr/local/bin/canaryos-postinst-beta",
   "reinicio": true,
-  "sha256": "dec3dbb862b83b2140e9389343c4f8ae8ece89d3e0d2dec7ebd12cccbdeaf379",
-  "tamano": 16769368,
-  "version": "0.2.0-beta.6"
+  "sha256": "417ae25fe3356784a88e31aab9512f36a3ffa70f31f06d353f376de2d2af56cf",
+  "tamano": 16764589,
+  "version": "0.2.0-beta.7"
 }
